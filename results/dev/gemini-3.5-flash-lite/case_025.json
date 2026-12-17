@@ -1,0 +1,109 @@
+{
+  "case_id": "case_025",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Andreas Moser",
+    "period": "2025-03",
+    "base_salary": 2800.54,
+    "special_payment": 0.0,
+    "gross_pay": 2800.54,
+    "net_pay": 1837.15,
+    "payment_iban": "AT543102786814473947"
+  },
+  "payslip_seconds": 0.9,
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Andreas Moser",
+    "iban": "AT543102786814473947",
+    "period": "2025-03",
+    "opening_balance": 1650.8,
+    "closing_balance": 2060.15,
+    "transactions": [
+      {
+        "date": "2025-03-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -459.29
+      },
+      {
+        "date": "2025-03-03",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -86.04
+      },
+      {
+        "date": "2025-03-07",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -38.69
+      },
+      {
+        "date": "2025-03-10",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -112.33
+      },
+      {
+        "date": "2025-03-11",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -55.85
+      },
+      {
+        "date": "2025-03-12",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -36.76
+      },
+      {
+        "date": "2025-03-13",
+        "description": "Salary 03/2025",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 1837.15
+      },
+      {
+        "date": "2025-03-16",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -57.94
+      },
+      {
+        "date": "2025-03-18",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -96.85
+      },
+      {
+        "date": "2025-03-19",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -74.45
+      },
+      {
+        "date": "2025-03-23",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -156.58
+      },
+      {
+        "date": "2025-03-23",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -28.98
+      },
+      {
+        "date": "2025-03-26",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -151.97
+      },
+      {
+        "date": "2025-03-28",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -72.07
+      }
+    ]
+  },
+  "bank_statement_seconds": 2.2
+}

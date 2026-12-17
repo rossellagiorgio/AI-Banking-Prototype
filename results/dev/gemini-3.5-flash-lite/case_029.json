@@ -1,0 +1,163 @@
+{
+  "case_id": "case_029",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Tobias Wagner",
+    "period": "2026-10",
+    "base_salary": 3062.89,
+    "special_payment": 0.0,
+    "gross_pay": 3062.89,
+    "net_pay": 2009.26,
+    "payment_iban": "AT437575844198665240"
+  },
+  "payslip_seconds": 0.8,
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Tobias Wagner",
+    "iban": "AT437575844198665240",
+    "period": "2026-10",
+    "opening_balance": 5396.21,
+    "closing_balance": 5070.61,
+    "transactions": [
+      {
+        "date": "2026-10-02",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -66.77
+      },
+      {
+        "date": "2026-10-02",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -124.13
+      },
+      {
+        "date": "2026-10-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -502.31
+      },
+      {
+        "date": "2026-10-03",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -145.22
+      },
+      {
+        "date": "2026-10-03",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -90.99
+      },
+      {
+        "date": "2026-10-05",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -97.43
+      },
+      {
+        "date": "2026-10-06",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -151.13
+      },
+      {
+        "date": "2026-10-07",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -130.33
+      },
+      {
+        "date": "2026-10-08",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -17.53
+      },
+      {
+        "date": "2026-10-09",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -109.91
+      },
+      {
+        "date": "2026-10-10",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -3.44
+      },
+      {
+        "date": "2026-10-11",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -75.22
+      },
+      {
+        "date": "2026-10-13",
+        "description": "Salary 10/2026",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 2009.26
+      },
+      {
+        "date": "2026-10-16",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -102.83
+      },
+      {
+        "date": "2026-10-18",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -65.07
+      },
+      {
+        "date": "2026-10-18",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -114.08
+      },
+      {
+        "date": "2026-10-19",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -39.58
+      },
+      {
+        "date": "2026-10-21",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -117.84
+      },
+      {
+        "date": "2026-10-21",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -142.73
+      },
+      {
+        "date": "2026-10-22",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -36.98
+      },
+      {
+        "date": "2026-10-22",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -2.8
+      },
+      {
+        "date": "2026-10-25",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -51.78
+      },
+      {
+        "date": "2026-10-27",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -146.76
+      }
+    ]
+  },
+  "bank_statement_seconds": 3.2
+}

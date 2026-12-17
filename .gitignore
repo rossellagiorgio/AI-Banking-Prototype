@@ -1,0 +1,6 @@
+.env
+.vscode/
+*.zip
+data/external/
+.ipynb_checkpoints/
+__pycache__/

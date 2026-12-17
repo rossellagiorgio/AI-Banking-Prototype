@@ -1,0 +1,157 @@
+{
+  "case_id": "case_034",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Laura Steiner",
+    "period": "2025-07",
+    "base_salary": 4717.21,
+    "special_payment": 0.0,
+    "gross_pay": 4717.21,
+    "net_pay": 3094.49,
+    "payment_iban": "AT785477725228728080"
+  },
+  "payslip_seconds": 0.9,
+  "bank_statement": {
+    "bank_name": "Wiener Kreditbank AG",
+    "account_holder": "Laura Steiner",
+    "iban": "AT785477725228728080",
+    "period": "2025-07",
+    "opening_balance": 1690.82,
+    "closing_balance": 2500.44,
+    "transactions": [
+      {
+        "date": "2025-07-01",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -84.49
+      },
+      {
+        "date": "2025-07-02",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -65.92
+      },
+      {
+        "date": "2025-07-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -773.62
+      },
+      {
+        "date": "2025-07-03",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -150.69
+      },
+      {
+        "date": "2025-07-06",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -144.3
+      },
+      {
+        "date": "2025-07-10",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -79.84
+      },
+      {
+        "date": "2025-07-12",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -125.22
+      },
+      {
+        "date": "2025-07-13",
+        "description": "Salary 07/2025",
+        "counterparty": "Nordalp Consulting GmbH",
+        "amount": 3094.49
+      },
+      {
+        "date": "2025-07-14",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -4.59
+      },
+      {
+        "date": "2025-07-15",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -39.7
+      },
+      {
+        "date": "2025-07-17",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -59.85
+      },
+      {
+        "date": "2025-07-17",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -39.35
+      },
+      {
+        "date": "2025-07-20",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -105.35
+      },
+      {
+        "date": "2025-07-20",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -104.19
+      },
+      {
+        "date": "2025-07-20",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -41.12
+      },
+      {
+        "date": "2025-07-23",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -3.42
+      },
+      {
+        "date": "2025-07-23",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -68.74
+      },
+      {
+        "date": "2025-07-23",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -48.5
+      },
+      {
+        "date": "2025-07-24",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -85.04
+      },
+      {
+        "date": "2025-07-27",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -37.87
+      },
+      {
+        "date": "2025-07-27",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -103.33
+      },
+      {
+        "date": "2025-07-28",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -119.74
+      }
+    ]
+  },
+  "bank_statement_seconds": 3.2
+}

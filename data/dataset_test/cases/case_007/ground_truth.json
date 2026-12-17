@@ -1,0 +1,191 @@
+{
+  "case_id": "case_007",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Lukas Fischer",
+    "period": "2025-08",
+    "pay_date": "2025-08-13",
+    "base_salary": 3121.49,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3121.49,
+    "social_security": 561.87,
+    "income_tax": 511.92,
+    "net_pay": 2047.7,
+    "payment_iban": "AT220598860717549023"
+  },
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Lukas Fischer",
+    "iban": "AT220598860717549023",
+    "period": "2025-09",
+    "opening_balance": 4320.07,
+    "closing_balance": 3993.81,
+    "transactions": [
+      {
+        "date": "2025-09-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -511.93
+      },
+      {
+        "date": "2025-09-04",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -26.41
+      },
+      {
+        "date": "2025-09-04",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -131.97
+      },
+      {
+        "date": "2025-09-04",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -116.11
+      },
+      {
+        "date": "2025-09-05",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -99.79
+      },
+      {
+        "date": "2025-09-05",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -89.07
+      },
+      {
+        "date": "2025-09-06",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -106.93
+      },
+      {
+        "date": "2025-09-09",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -95.02
+      },
+      {
+        "date": "2025-09-09",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -116.46
+      },
+      {
+        "date": "2025-09-11",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -112.23
+      },
+      {
+        "date": "2025-09-11",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -89.38
+      },
+      {
+        "date": "2025-09-13",
+        "description": "Salary 09/2025",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 2047.7
+      },
+      {
+        "date": "2025-09-14",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -11.95
+      },
+      {
+        "date": "2025-09-14",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -35.65
+      },
+      {
+        "date": "2025-09-15",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -27.27
+      },
+      {
+        "date": "2025-09-18",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -124.95
+      },
+      {
+        "date": "2025-09-21",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -95.09
+      },
+      {
+        "date": "2025-09-21",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -119.66
+      },
+      {
+        "date": "2025-09-22",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -60.65
+      },
+      {
+        "date": "2025-09-25",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -32.49
+      },
+      {
+        "date": "2025-09-26",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -132.07
+      },
+      {
+        "date": "2025-09-27",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -105.72
+      },
+      {
+        "date": "2025-09-27",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -113.31
+      },
+      {
+        "date": "2025-09-27",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -19.85
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-09-13",
+    "description": "Salary 09/2025",
+    "counterparty": "Alpenblick Logistik GmbH",
+    "amount": 2047.7
+  },
+  "anomalies": [
+    {
+      "type": "period_mismatch",
+      "description": "Bank statement covers a different month than the payslip.",
+      "details": {
+        "payslip_period": "2025-08",
+        "statement_period": "2025-09"
+      }
+    }
+  ],
+  "edge_case": null,
+  "payslip_style": "eu",
+  "statement_style": "en",
+  "statement_layout": "typewriter"
+}

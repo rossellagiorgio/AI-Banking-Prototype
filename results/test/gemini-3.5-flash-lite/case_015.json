@@ -1,0 +1,97 @@
+{
+  "case_id": "case_015",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Felix Wagner",
+    "period": "2025-04",
+    "base_salary": 4676.26,
+    "special_payment": 0.0,
+    "gross_pay": 4676.26,
+    "net_pay": 3067.62,
+    "payment_iban": "AT714844701074795593"
+  },
+  "payslip_seconds": 63.0,
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Felix Wagner",
+    "iban": "AT714844701074795593",
+    "period": "2025-04",
+    "opening_balance": 3330.44,
+    "closing_balance": 5092.26,
+    "transactions": [
+      {
+        "date": "2025-04-01",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -48.05
+      },
+      {
+        "date": "2025-04-02",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -74.73
+      },
+      {
+        "date": "2025-04-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -766.9
+      },
+      {
+        "date": "2025-04-10",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -15.66
+      },
+      {
+        "date": "2025-04-13",
+        "description": "Salary 04/2025",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 3067.62
+      },
+      {
+        "date": "2025-04-15",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -30.57
+      },
+      {
+        "date": "2025-04-18",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -71.55
+      },
+      {
+        "date": "2025-04-20",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -65.77
+      },
+      {
+        "date": "2025-04-22",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -119.47
+      },
+      {
+        "date": "2025-04-23",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -3.43
+      },
+      {
+        "date": "2025-04-26",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -24.67
+      },
+      {
+        "date": "2025-04-27",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -85.0
+      }
+    ]
+  },
+  "bank_statement_seconds": 126.2
+}

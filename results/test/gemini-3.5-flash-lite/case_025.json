@@ -1,0 +1,103 @@
+{
+  "case_id": "case_025",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Felix Moser",
+    "period": "2025-04",
+    "base_salary": 2585.01,
+    "special_payment": 0.0,
+    "gross_pay": 2585.01,
+    "net_pay": 1695.77,
+    "payment_iban": "AT952976210421619306"
+  },
+  "payslip_seconds": 6.8,
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Stefan Huber",
+    "iban": "AT952976210421619306",
+    "period": "2025-04",
+    "opening_balance": 8933.96,
+    "closing_balance": 9368.74,
+    "transactions": [
+      {
+        "date": "2025-04-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -423.94
+      },
+      {
+        "date": "2025-04-03",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -41.01
+      },
+      {
+        "date": "2025-04-06",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -129.9
+      },
+      {
+        "date": "2025-04-06",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -46.82
+      },
+      {
+        "date": "2025-04-11",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -116.25
+      },
+      {
+        "date": "2025-04-13",
+        "description": "Salary 04/2025",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 1695.77
+      },
+      {
+        "date": "2025-04-14",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -7.32
+      },
+      {
+        "date": "2025-04-16",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -140.55
+      },
+      {
+        "date": "2025-04-17",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -54.63
+      },
+      {
+        "date": "2025-04-22",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -79.98
+      },
+      {
+        "date": "2025-04-25",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -121.67
+      },
+      {
+        "date": "2025-04-27",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -18.8
+      },
+      {
+        "date": "2025-04-28",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -80.12
+      }
+    ]
+  },
+  "bank_statement_seconds": 6.1
+}

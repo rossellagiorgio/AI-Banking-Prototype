@@ -1,0 +1,184 @@
+{
+  "bank_name": "Liberty National Bank",
+  "account_holder": "Linda Davis",
+  "iban": null,
+  "period": "2025-09",
+  "opening_balance": 1847.32,
+  "closing_balance": 9532.91,
+  "transactions": [
+    {
+      "date": "2025-09-01",
+      "description": "UBER TRIP REF: 775648",
+      "counterparty": "UBER TRIP",
+      "amount": 531.56
+    },
+    {
+      "date": "2025-09-01",
+      "description": "Chevron station #0441 38.2gal premium",
+      "counterparty": "Chevron station #0441",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-07",
+      "description": "WHOLE FOODS MARKET REF: 369975",
+      "counterparty": "WHOLE FOODS MARKET",
+      "amount": 1124.43
+    },
+    {
+      "date": "2025-09-07",
+      "description": "Walmart Supercenter #0441 self-checkout txn",
+      "counterparty": "Walmart Supercenter #0441",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-08",
+      "description": "CHIPOTLE MEXICAN",
+      "counterparty": "CHIPOTLE MEXICAN",
+      "amount": 5.32
+    },
+    {
+      "date": "2025-09-08",
+      "description": "McDonald's #8841 receipt 44-2019-US",
+      "counterparty": "McDonald's #8841",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-10",
+      "description": "APPLE.COM/BILL REF: 945454",
+      "counterparty": "APPLE.COM/BILL",
+      "amount": 293.13
+    },
+    {
+      "date": "2025-09-10",
+      "description": "Netflix US monthly standard 4K plan USD",
+      "counterparty": "Netflix US",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-11",
+      "description": "REWARDS REDEMPTION Chase Ultimate Rewards credit ref CUR-8841",
+      "counterparty": "REWARDS REDEMPTION",
+      "amount": -13.84
+    },
+    {
+      "date": "2025-09-13",
+      "description": "STARBUCKS COFFEE",
+      "counterparty": "STARBUCKS COFFEE",
+      "amount": 1520.75
+    },
+    {
+      "date": "2025-09-13",
+      "description": "DoorDash order #DD-44920-NYC ETA 35min",
+      "counterparty": "DoorDash",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-13",
+      "description": "WALMART SUPERCENTER",
+      "counterparty": "WALMART SUPERCENTER",
+      "amount": 28.13
+    },
+    {
+      "date": "2025-09-13",
+      "description": "Kroger store #8841 receipt 44-2019-US",
+      "counterparty": "Kroger store #8841",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-13",
+      "description": "SPOTIFY USA REF.: POS-188972",
+      "counterparty": "SPOTIFY USA",
+      "amount": 8.52
+    },
+    {
+      "date": "2025-09-13",
+      "description": "Hulu No Ads monthly subscription USD",
+      "counterparty": "Hulu",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-17",
+      "description": "TARGET STORE",
+      "counterparty": "TARGET STORE",
+      "amount": 1912.64
+    },
+    {
+      "date": "2025-09-17",
+      "description": "Trader Joe's receipt #TJ-44920-US store 421",
+      "counterparty": "Trader Joe's",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-21",
+      "description": "APPLE.COM/BILL",
+      "counterparty": "APPLE.COM/BILL",
+      "amount": 1095.48
+    },
+    {
+      "date": "2025-09-21",
+      "description": "Hulu No Ads monthly subscription USD",
+      "counterparty": "Hulu",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-23",
+      "description": "NETFLIX.COM",
+      "counterparty": "NETFLIX.COM",
+      "amount": 30.21
+    },
+    {
+      "date": "2025-09-23",
+      "description": "Uber trip UBR-4421-002-NYC receipt",
+      "counterparty": "Uber",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-26",
+      "description": "CLOTHING STORE",
+      "counterparty": "CLOTHING STORE",
+      "amount": 42.22
+    },
+    {
+      "date": "2025-09-26",
+      "description": "Gap Factory receipt #GAP-44920-NY store 88",
+      "counterparty": "Gap Factory",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-26",
+      "description": "SPOTIFY USA",
+      "counterparty": "SPOTIFY USA",
+      "amount": 5.08
+    },
+    {
+      "date": "2025-09-26",
+      "description": "Netflix US monthly standard 4K plan USD",
+      "counterparty": "Netflix US",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-26",
+      "description": "WALGREENS",
+      "counterparty": "WALGREENS",
+      "amount": 1065.49
+    },
+    {
+      "date": "2025-09-26",
+      "description": "Walgreens store #0441 script fill #WLG-8841",
+      "counterparty": "Walgreens",
+      "amount": 0.0
+    },
+    {
+      "date": "2025-09-28",
+      "description": "COSTCO WHOLESALE REF.: POS-402448",
+      "counterparty": "COSTCO WHOLESALE",
+      "amount": 36.47
+    },
+    {
+      "date": "2025-09-28",
+      "description": "Kroger store #8841 receipt 44-2019-US",
+      "counterparty": "Kroger store #8841",
+      "amount": 0.0
+    }
+  ]
+}

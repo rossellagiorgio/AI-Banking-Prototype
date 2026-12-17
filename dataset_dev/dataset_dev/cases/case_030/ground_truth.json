@@ -1,0 +1,90 @@
+{
+  "case_id": "case_030",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Andreas Huber",
+    "period": "2026-04",
+    "pay_date": "2026-04-28",
+    "base_salary": 3100.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3100.0,
+    "social_security": 558.0,
+    "income_tax": 508.4,
+    "net_pay": 2033.6,
+    "payment_iban": "AT614978403690034324"
+  },
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Andreas Huber",
+    "iban": "AT614978403690034324",
+    "period": "2026-04",
+    "opening_balance": 2952.32,
+    "closing_balance": 3982.14,
+    "transactions": [
+      {
+        "date": "2026-04-02",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -7.16
+      },
+      {
+        "date": "2026-04-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -610.08
+      },
+      {
+        "date": "2026-04-03",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -104.1
+      },
+      {
+        "date": "2026-04-03",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -71.21
+      },
+      {
+        "date": "2026-04-04",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -62.2
+      },
+      {
+        "date": "2026-04-14",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -19.86
+      },
+      {
+        "date": "2026-04-18",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -31.46
+      },
+      {
+        "date": "2026-04-18",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -97.71
+      },
+      {
+        "date": "2026-04-28",
+        "description": "Salary 04/2026",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 2033.6
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-04-28",
+    "description": "Salary 04/2026",
+    "counterparty": "Kaiserwald Bau AG",
+    "amount": 2033.6
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "number_style": "eu"
+}

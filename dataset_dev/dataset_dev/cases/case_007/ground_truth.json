@@ -1,0 +1,102 @@
+{
+  "case_id": "case_007",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "David Berger",
+    "period": "2025-11",
+    "pay_date": "2025-11-28",
+    "base_salary": 2850.0,
+    "special_payment": 2850.0,
+    "special_payment_label": "Christmas bonus (13th salary)",
+    "gross_pay": 5700.0,
+    "social_security": 1026.0,
+    "income_tax": 934.8,
+    "net_pay": 3739.2,
+    "payment_iban": "AT435346247510799118"
+  },
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "David Berger",
+    "iban": "AT435346247510799118",
+    "period": "2025-11",
+    "opening_balance": 1507.27,
+    "closing_balance": 3483.54,
+    "transactions": [
+      {
+        "date": "2025-11-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -1121.76
+      },
+      {
+        "date": "2025-11-03",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -47.5
+      },
+      {
+        "date": "2025-11-04",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -68.62
+      },
+      {
+        "date": "2025-11-05",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -18.27
+      },
+      {
+        "date": "2025-11-06",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -100.88
+      },
+      {
+        "date": "2025-11-09",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -112.32
+      },
+      {
+        "date": "2025-11-22",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -39.43
+      },
+      {
+        "date": "2025-11-22",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -112.98
+      },
+      {
+        "date": "2025-11-23",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -75.34
+      },
+      {
+        "date": "2025-11-26",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -65.83
+      },
+      {
+        "date": "2025-11-28",
+        "description": "Salary 11/2025",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 3739.2
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-11-28",
+    "description": "Salary 11/2025",
+    "counterparty": "Kaiserwald Bau AG",
+    "amount": 3739.2
+  },
+  "anomalies": [],
+  "edge_case": "legit_special_payment",
+  "number_style": "en"
+}

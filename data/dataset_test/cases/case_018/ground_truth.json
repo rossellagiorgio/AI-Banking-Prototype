@@ -1,0 +1,152 @@
+{
+  "case_id": "case_018",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Andreas Steiner",
+    "period": "2026-01",
+    "pay_date": "2026-01-13",
+    "base_salary": 5028.1,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 5028.1,
+    "social_security": 905.06,
+    "income_tax": 824.61,
+    "net_pay": 3298.43,
+    "payment_iban": "AT802315170098294940"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Andreas Steiner",
+    "iban": "AT802315170098294940",
+    "period": "2026-01",
+    "opening_balance": 2339.81,
+    "closing_balance": 3639.56,
+    "transactions": [
+      {
+        "date": "2026-01-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -824.61
+      },
+      {
+        "date": "2026-01-05",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -103.0
+      },
+      {
+        "date": "2026-01-07",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -27.34
+      },
+      {
+        "date": "2026-01-07",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -122.74
+      },
+      {
+        "date": "2026-01-08",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -127.23
+      },
+      {
+        "date": "2026-01-10",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -22.59
+      },
+      {
+        "date": "2026-01-11",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -145.79
+      },
+      {
+        "date": "2026-01-11",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -58.39
+      },
+      {
+        "date": "2026-01-12",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -27.06
+      },
+      {
+        "date": "2026-01-12",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -69.51
+      },
+      {
+        "date": "2026-01-13",
+        "description": "Salary 01/2026",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 3298.43
+      },
+      {
+        "date": "2026-01-14",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -106.55
+      },
+      {
+        "date": "2026-01-19",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -47.49
+      },
+      {
+        "date": "2026-01-20",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -118.84
+      },
+      {
+        "date": "2026-01-21",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -5.18
+      },
+      {
+        "date": "2026-01-23",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -23.16
+      },
+      {
+        "date": "2026-01-24",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -11.78
+      },
+      {
+        "date": "2026-01-24",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -102.77
+      },
+      {
+        "date": "2026-01-28",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -54.65
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-01-13",
+    "description": "Salary 01/2026",
+    "counterparty": "Donautal Software GmbH",
+    "amount": 3298.43
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "payslip_style": "en",
+  "statement_style": "eu",
+  "statement_layout": "classic"
+}

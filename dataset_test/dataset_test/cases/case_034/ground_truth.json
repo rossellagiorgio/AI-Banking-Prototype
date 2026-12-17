@@ -1,0 +1,110 @@
+{
+  "case_id": "case_034",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Theresa Mayer",
+    "period": null,
+    "pay_date": "2026-01-28",
+    "base_salary": 4300.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 4300.0,
+    "social_security": 774.0,
+    "income_tax": 705.2,
+    "net_pay": 2820.8,
+    "payment_iban": "AT630355040679434009"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Theresa Mayer",
+    "iban": "AT630355040679434009",
+    "period": "2026-01",
+    "opening_balance": 2124.07,
+    "closing_balance": 3399.97,
+    "transactions": [
+      {
+        "date": "2026-01-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -846.24
+      },
+      {
+        "date": "2026-01-10",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -87.28
+      },
+      {
+        "date": "2026-01-11",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -116.3
+      },
+      {
+        "date": "2026-01-12",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -62.01
+      },
+      {
+        "date": "2026-01-13",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -108.47
+      },
+      {
+        "date": "2026-01-18",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -71.24
+      },
+      {
+        "date": "2026-01-19",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -31.06
+      },
+      {
+        "date": "2026-01-21",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -40.76
+      },
+      {
+        "date": "2026-01-22",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -69.32
+      },
+      {
+        "date": "2026-01-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -112.22
+      },
+      {
+        "date": "2026-01-28",
+        "description": "Salary 01/2026",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 2820.8
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-01-28",
+    "description": "Salary 01/2026",
+    "counterparty": "Steirerhof Hotels GmbH",
+    "amount": 2820.8
+  },
+  "anomalies": [
+    {
+      "type": "missing_field",
+      "description": "A mandatory payslip field is missing.",
+      "details": {
+        "field": "period"
+      }
+    }
+  ],
+  "edge_case": null,
+  "number_style": "eu"
+}

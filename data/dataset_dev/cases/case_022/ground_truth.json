@@ -1,0 +1,182 @@
+{
+  "case_id": "case_022",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Julia Mayer",
+    "period": "2025-04",
+    "pay_date": "2025-04-13",
+    "base_salary": 4694.04,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 4694.04,
+    "social_security": 844.93,
+    "income_tax": 769.82,
+    "net_pay": 3079.29,
+    "payment_iban": "AT322141888059296222"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Julia Mayer",
+    "iban": "AT322141888059296222",
+    "period": "2025-04",
+    "opening_balance": 1342.96,
+    "closing_balance": 1605.81,
+    "transactions": [
+      {
+        "date": "2025-04-02",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -58.47
+      },
+      {
+        "date": "2025-04-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -769.82
+      },
+      {
+        "date": "2025-04-03",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -128.59
+      },
+      {
+        "date": "2025-04-04",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -133.11
+      },
+      {
+        "date": "2025-04-07",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -107.14
+      },
+      {
+        "date": "2025-04-08",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -151.67
+      },
+      {
+        "date": "2025-04-09",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -101.38
+      },
+      {
+        "date": "2025-04-10",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -79.95
+      },
+      {
+        "date": "2025-04-12",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -66.31
+      },
+      {
+        "date": "2025-04-13",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -59.96
+      },
+      {
+        "date": "2025-04-13",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -60.11
+      },
+      {
+        "date": "2025-04-13",
+        "description": "Salary 04/2025",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 3079.29
+      },
+      {
+        "date": "2025-04-14",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -128.62
+      },
+      {
+        "date": "2025-04-17",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -130.81
+      },
+      {
+        "date": "2025-04-19",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -73.56
+      },
+      {
+        "date": "2025-04-20",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -113.78
+      },
+      {
+        "date": "2025-04-20",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -118.62
+      },
+      {
+        "date": "2025-04-24",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -152.29
+      },
+      {
+        "date": "2025-04-25",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -44.28
+      },
+      {
+        "date": "2025-04-26",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -38.27
+      },
+      {
+        "date": "2025-04-26",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -142.12
+      },
+      {
+        "date": "2025-04-26",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -23.45
+      },
+      {
+        "date": "2025-04-28",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -87.95
+      },
+      {
+        "date": "2025-04-28",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -46.18
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-04-13",
+    "description": "Salary 04/2025",
+    "counterparty": "Donautal Software GmbH",
+    "amount": 3079.29
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "payslip_style": "eu",
+  "statement_style": "en",
+  "statement_layout": "classic"
+}

@@ -1,0 +1,93 @@
+{
+  "case_id": "case_033",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Andreas Berger",
+    "period": "2025-03",
+    "pay_date": "2025-03-28",
+    "base_salary": 3850.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3850.0,
+    "social_security": 693.0,
+    "income_tax": 631.4,
+    "net_pay": 2525.6,
+    "payment_iban": "AT790161006348471687"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Andreas Berger",
+    "iban": "AT790161006348471687",
+    "period": "2025-04",
+    "opening_balance": 3875.69,
+    "closing_balance": 5388.17,
+    "transactions": [
+      {
+        "date": "2025-04-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -757.68
+      },
+      {
+        "date": "2025-04-06",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -57.68
+      },
+      {
+        "date": "2025-04-07",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -47.71
+      },
+      {
+        "date": "2025-04-16",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -7.15
+      },
+      {
+        "date": "2025-04-18",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -11.81
+      },
+      {
+        "date": "2025-04-19",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -12.42
+      },
+      {
+        "date": "2025-04-25",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -118.67
+      },
+      {
+        "date": "2025-04-28",
+        "description": "Salary 04/2025",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 2525.6
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-04-28",
+    "description": "Salary 04/2025",
+    "counterparty": "Kaiserwald Bau AG",
+    "amount": 2525.6
+  },
+  "anomalies": [
+    {
+      "type": "period_mismatch",
+      "description": "Bank statement covers a different month than the payslip.",
+      "details": {
+        "payslip_period": "2025-03",
+        "statement_period": "2025-04"
+      }
+    }
+  ],
+  "edge_case": null,
+  "number_style": "eu"
+}

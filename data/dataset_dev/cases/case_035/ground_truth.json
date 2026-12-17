@@ -1,0 +1,128 @@
+{
+  "case_id": "case_035",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Anna Mayer",
+    "period": "2025-06",
+    "pay_date": "2025-06-13",
+    "base_salary": 2246.97,
+    "special_payment": 2246.97,
+    "special_payment_label": "Holiday bonus (14th salary)",
+    "gross_pay": 4493.94,
+    "social_security": 808.91,
+    "income_tax": 737.01,
+    "net_pay": 2948.02,
+    "payment_iban": "AT591803397401489025"
+  },
+  "bank_statement": {
+    "bank_name": "Wiener Kreditbank AG",
+    "account_holder": "Anna Mayer",
+    "iban": "AT591803397401489025",
+    "period": "2025-06",
+    "opening_balance": 3398.82,
+    "closing_balance": 4354.7,
+    "transactions": [
+      {
+        "date": "2025-06-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -737.0
+      },
+      {
+        "date": "2025-06-10",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -89.41
+      },
+      {
+        "date": "2025-06-11",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -121.2
+      },
+      {
+        "date": "2025-06-11",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -100.29
+      },
+      {
+        "date": "2025-06-13",
+        "description": "Salary 06/2025",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 2948.02
+      },
+      {
+        "date": "2025-06-14",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -131.99
+      },
+      {
+        "date": "2025-06-18",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -61.5
+      },
+      {
+        "date": "2025-06-19",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -118.6
+      },
+      {
+        "date": "2025-06-19",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -106.94
+      },
+      {
+        "date": "2025-06-20",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -152.18
+      },
+      {
+        "date": "2025-06-23",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -145.98
+      },
+      {
+        "date": "2025-06-23",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -14.16
+      },
+      {
+        "date": "2025-06-24",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -124.53
+      },
+      {
+        "date": "2025-06-24",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -10.32
+      },
+      {
+        "date": "2025-06-26",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -78.04
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-06-13",
+    "description": "Salary 06/2025",
+    "counterparty": "Steirerhof Hotels GmbH",
+    "amount": 2948.02
+  },
+  "anomalies": [],
+  "edge_case": "legit_special_payment",
+  "payslip_style": "eu",
+  "statement_style": "en",
+  "statement_layout": "modern"
+}

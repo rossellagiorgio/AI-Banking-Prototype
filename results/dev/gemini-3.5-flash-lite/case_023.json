@@ -1,0 +1,157 @@
+{
+  "case_id": "case_023",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Theresa Bauer",
+    "period": "2026-11",
+    "base_salary": 2915.32,
+    "special_payment": 2915.32,
+    "gross_pay": 5830.64,
+    "net_pay": 3824.9,
+    "payment_iban": "AT790104328986143410"
+  },
+  "payslip_seconds": 1.0,
+  "bank_statement": {
+    "bank_name": "Wiener Kreditbank AG",
+    "account_holder": "Theresa Bauer",
+    "iban": "AT790104328986143410",
+    "period": "2026-11",
+    "opening_balance": 1924.28,
+    "closing_balance": 3257.9,
+    "transactions": [
+      {
+        "date": "2026-11-01",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -81.88
+      },
+      {
+        "date": "2026-11-01",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -124.22
+      },
+      {
+        "date": "2026-11-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -956.23
+      },
+      {
+        "date": "2026-11-04",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -94.49
+      },
+      {
+        "date": "2026-11-08",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -24.25
+      },
+      {
+        "date": "2026-11-08",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -66.57
+      },
+      {
+        "date": "2026-11-12",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -149.78
+      },
+      {
+        "date": "2026-11-12",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -115.61
+      },
+      {
+        "date": "2026-11-12",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -54.47
+      },
+      {
+        "date": "2026-11-13",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -41.32
+      },
+      {
+        "date": "2026-11-13",
+        "description": "Salary 11/2026",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 3824.9
+      },
+      {
+        "date": "2026-11-14",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -97.3
+      },
+      {
+        "date": "2026-11-16",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -30.25
+      },
+      {
+        "date": "2026-11-17",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -5.15
+      },
+      {
+        "date": "2026-11-18",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -123.89
+      },
+      {
+        "date": "2026-11-21",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -121.58
+      },
+      {
+        "date": "2026-11-21",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -130.71
+      },
+      {
+        "date": "2026-11-22",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -15.27
+      },
+      {
+        "date": "2026-11-22",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -154.03
+      },
+      {
+        "date": "2026-11-24",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -22.68
+      },
+      {
+        "date": "2026-11-26",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -72.85
+      },
+      {
+        "date": "2026-11-28",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -8.75
+      }
+    ]
+  },
+  "bank_statement_seconds": 3.1
+}

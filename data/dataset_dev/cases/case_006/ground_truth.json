@@ -1,0 +1,190 @@
+{
+  "case_id": "case_006",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Theresa Moser",
+    "period": null,
+    "pay_date": "2025-03-13",
+    "base_salary": 3035.81,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3035.81,
+    "social_security": 546.45,
+    "income_tax": 497.87,
+    "net_pay": 1991.49,
+    "payment_iban": "AT342160733754330365"
+  },
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Theresa Moser",
+    "iban": "AT342160733754330365",
+    "period": "2025-03",
+    "opening_balance": 2379.77,
+    "closing_balance": 2142.6,
+    "transactions": [
+      {
+        "date": "2025-03-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -497.87
+      },
+      {
+        "date": "2025-03-04",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -29.68
+      },
+      {
+        "date": "2025-03-09",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -101.43
+      },
+      {
+        "date": "2025-03-09",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -18.8
+      },
+      {
+        "date": "2025-03-10",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -49.94
+      },
+      {
+        "date": "2025-03-10",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -21.73
+      },
+      {
+        "date": "2025-03-11",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -95.96
+      },
+      {
+        "date": "2025-03-12",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -12.85
+      },
+      {
+        "date": "2025-03-13",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -154.08
+      },
+      {
+        "date": "2025-03-13",
+        "description": "Salary 03/2025",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 1991.49
+      },
+      {
+        "date": "2025-03-14",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -114.92
+      },
+      {
+        "date": "2025-03-14",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -64.37
+      },
+      {
+        "date": "2025-03-14",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -147.76
+      },
+      {
+        "date": "2025-03-17",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -61.71
+      },
+      {
+        "date": "2025-03-18",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -147.58
+      },
+      {
+        "date": "2025-03-18",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -49.1
+      },
+      {
+        "date": "2025-03-19",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -41.48
+      },
+      {
+        "date": "2025-03-20",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -48.65
+      },
+      {
+        "date": "2025-03-22",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -98.59
+      },
+      {
+        "date": "2025-03-22",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -113.56
+      },
+      {
+        "date": "2025-03-22",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -141.93
+      },
+      {
+        "date": "2025-03-23",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -2.26
+      },
+      {
+        "date": "2025-03-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -105.95
+      },
+      {
+        "date": "2025-03-26",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -108.46
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-03-13",
+    "description": "Salary 03/2025",
+    "counterparty": "Steirerhof Hotels GmbH",
+    "amount": 1991.49
+  },
+  "anomalies": [
+    {
+      "type": "missing_field",
+      "description": "A mandatory payslip field is missing.",
+      "details": {
+        "field": "period"
+      }
+    }
+  ],
+  "edge_case": null,
+  "payslip_style": "eu",
+  "statement_style": "eu",
+  "statement_layout": "typewriter"
+}

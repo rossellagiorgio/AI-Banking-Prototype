@@ -1,0 +1,96 @@
+{
+  "case_id": "case_021",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Laura Weber",
+    "period": "2026-03",
+    "pay_date": "2026-03-28",
+    "base_salary": 4800.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 4800.0,
+    "social_security": 864.0,
+    "income_tax": 787.2,
+    "net_pay": 3148.8,
+    "payment_iban": "AT903460783201887828"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Laura Weber",
+    "iban": "AT903460783201887828",
+    "period": "2026-03",
+    "opening_balance": 4937.02,
+    "closing_balance": 6725.56,
+    "transactions": [
+      {
+        "date": "2026-03-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -944.64
+      },
+      {
+        "date": "2026-03-04",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -63.52
+      },
+      {
+        "date": "2026-03-06",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -16.9
+      },
+      {
+        "date": "2026-03-07",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -21.29
+      },
+      {
+        "date": "2026-03-11",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -72.25
+      },
+      {
+        "date": "2026-03-17",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -35.54
+      },
+      {
+        "date": "2026-03-21",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -66.73
+      },
+      {
+        "date": "2026-03-22",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -100.41
+      },
+      {
+        "date": "2026-03-27",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -38.98
+      },
+      {
+        "date": "2026-03-28",
+        "description": "Salary 03/2026",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 3148.8
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-03-28",
+    "description": "Salary 03/2026",
+    "counterparty": "Kaiserwald Bau AG",
+    "amount": 3148.8
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "number_style": "en"
+}

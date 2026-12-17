@@ -1,0 +1,109 @@
+{
+  "case_id": "case_005",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Tobias Huber",
+    "period": "2025-03",
+    "base_salary": 3200.67,
+    "special_payment": 0.0,
+    "gross_pay": 3200.67,
+    "net_pay": 2099.64,
+    "payment_iban": "AT824493534874016400"
+  },
+  "payslip_seconds": 1.2,
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Tobias Huber",
+    "iban": "AT824493534874016400",
+    "period": "2025-03",
+    "opening_balance": 2550.77,
+    "closing_balance": 3022.42,
+    "transactions": [
+      {
+        "date": "2025-03-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -524.91
+      },
+      {
+        "date": "2025-03-04",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -122.92
+      },
+      {
+        "date": "2025-03-05",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -21.75
+      },
+      {
+        "date": "2025-03-07",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -40.68
+      },
+      {
+        "date": "2025-03-10",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -141.34
+      },
+      {
+        "date": "2025-03-13",
+        "description": "Salary 03/2025",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 2099.64
+      },
+      {
+        "date": "2025-03-15",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -111.38
+      },
+      {
+        "date": "2025-03-18",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -19.34
+      },
+      {
+        "date": "2025-03-21",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -27.05
+      },
+      {
+        "date": "2025-03-23",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -86.57
+      },
+      {
+        "date": "2025-03-24",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -145.49
+      },
+      {
+        "date": "2025-03-26",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -141.33
+      },
+      {
+        "date": "2025-03-27",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -92.29
+      },
+      {
+        "date": "2025-03-28",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -152.94
+      }
+    ]
+  },
+  "bank_statement_seconds": 2.4
+}

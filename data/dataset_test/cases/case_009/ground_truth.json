@@ -1,0 +1,118 @@
+{
+  "case_id": "case_009",
+  "payslip": {
+    "employer_name": null,
+    "employee_name": "Felix Huber",
+    "period": "2025-01",
+    "pay_date": "2025-01-13",
+    "base_salary": 3046.66,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3046.66,
+    "social_security": 548.4,
+    "income_tax": 499.65,
+    "net_pay": 1998.61,
+    "payment_iban": "AT164252155497939699"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Felix Huber",
+    "iban": "AT164252155497939699",
+    "period": "2025-01",
+    "opening_balance": 24186.35,
+    "closing_balance": 24821.59,
+    "transactions": [
+      {
+        "date": "2025-01-02",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -138.1
+      },
+      {
+        "date": "2025-01-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -499.65
+      },
+      {
+        "date": "2025-01-08",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -139.26
+      },
+      {
+        "date": "2025-01-13",
+        "description": "Salary 01/2025",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 1998.61
+      },
+      {
+        "date": "2025-01-16",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -114.65
+      },
+      {
+        "date": "2025-01-19",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -18.97
+      },
+      {
+        "date": "2025-01-21",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -8.79
+      },
+      {
+        "date": "2025-01-22",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -31.7
+      },
+      {
+        "date": "2025-01-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -132.68
+      },
+      {
+        "date": "2025-01-25",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -123.62
+      },
+      {
+        "date": "2025-01-26",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -70.09
+      },
+      {
+        "date": "2025-01-27",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -85.86
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-01-13",
+    "description": "Salary 01/2025",
+    "counterparty": "Donautal Software GmbH",
+    "amount": 1998.61
+  },
+  "anomalies": [
+    {
+      "type": "missing_field",
+      "description": "A mandatory payslip field is missing.",
+      "details": {
+        "field": "employer_name"
+      }
+    }
+  ],
+  "edge_case": null,
+  "payslip_style": "eu",
+  "statement_style": "eu",
+  "statement_layout": "classic"
+}

@@ -1,0 +1,87 @@
+{
+  "case_id": "case_034",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Julia Fischer",
+    "period": "2026-04",
+    "pay_date": "2026-04-28",
+    "base_salary": 3100.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3100.0,
+    "social_security": 558.0,
+    "income_tax": 508.4,
+    "net_pay": 2033.6,
+    "payment_iban": "AT746886239240758181"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Julia Fischer",
+    "iban": "AT746886239240758181",
+    "period": "2026-04",
+    "opening_balance": 2053.6,
+    "closing_balance": 3240.54,
+    "transactions": [
+      {
+        "date": "2026-04-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -610.08
+      },
+      {
+        "date": "2026-04-03",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -98.92
+      },
+      {
+        "date": "2026-04-12",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -52.71
+      },
+      {
+        "date": "2026-04-13",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -48.01
+      },
+      {
+        "date": "2026-04-17",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -100.57
+      },
+      {
+        "date": "2026-04-25",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -36.37
+      },
+      {
+        "date": "2026-04-28",
+        "description": "Salary 04/2026",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 2033.6
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-04-28",
+    "description": "Salary 04/2026",
+    "counterparty": "Steirerhof Hotels GmbH",
+    "amount": 2033.6
+  },
+  "anomalies": [
+    {
+      "type": "balance_inconsistency",
+      "description": "Closing balance does not match opening balance plus transactions.",
+      "details": {
+        "computed_closing": 3140.54,
+        "printed_closing": 3240.54
+      }
+    }
+  ],
+  "edge_case": null,
+  "number_style": "eu"
+}

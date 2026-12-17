@@ -1,0 +1,90 @@
+{
+  "case_id": "case_029",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Tobias Wagner",
+    "period": "2025-05",
+    "pay_date": "2025-05-28",
+    "base_salary": 3750.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3750.0,
+    "social_security": 675.0,
+    "income_tax": 615.0,
+    "net_pay": 2460.0,
+    "payment_iban": "AT225847876053997788"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Tobias Wagner",
+    "iban": "AT225847876053997788",
+    "period": "2025-05",
+    "opening_balance": 326.89,
+    "closing_balance": 1522.93,
+    "transactions": [
+      {
+        "date": "2025-05-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -738.0
+      },
+      {
+        "date": "2025-05-05",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -99.96
+      },
+      {
+        "date": "2025-05-05",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -64.24
+      },
+      {
+        "date": "2025-05-10",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -99.74
+      },
+      {
+        "date": "2025-05-10",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -54.67
+      },
+      {
+        "date": "2025-05-14",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -114.03
+      },
+      {
+        "date": "2025-05-20",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -43.24
+      },
+      {
+        "date": "2025-05-23",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -50.08
+      },
+      {
+        "date": "2025-05-28",
+        "description": "Salary 05/2025",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 2460.0
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-05-28",
+    "description": "Salary 05/2025",
+    "counterparty": "Alpenblick Logistik GmbH",
+    "amount": 2460.0
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "number_style": "en"
+}

@@ -1,0 +1,151 @@
+{
+  "case_id": "case_002",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Felix Pichler",
+    "period": "2026-09",
+    "base_salary": 4576.24,
+    "special_payment": 0.0,
+    "gross_pay": 4576.24,
+    "net_pay": 3002.02,
+    "payment_iban": "AT388496965328710122"
+  },
+  "payslip_seconds": 0.9,
+  "bank_statement": {
+    "bank_name": "Wiener Kreditbank AG",
+    "account_holder": "Felix Pichler",
+    "iban": "AT388496965328710122",
+    "period": "2026-09",
+    "opening_balance": 1887.07,
+    "closing_balance": 2484.18,
+    "transactions": [
+      {
+        "date": "2026-09-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -750.5
+      },
+      {
+        "date": "2026-09-03",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -61.15
+      },
+      {
+        "date": "2026-09-03",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -77.33
+      },
+      {
+        "date": "2026-09-03",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -120.7
+      },
+      {
+        "date": "2026-09-04",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -139.14
+      },
+      {
+        "date": "2026-09-04",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -48.26
+      },
+      {
+        "date": "2026-09-04",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -138.2
+      },
+      {
+        "date": "2026-09-05",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -120.19
+      },
+      {
+        "date": "2026-09-06",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -2.5
+      },
+      {
+        "date": "2026-09-08",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -148.78
+      },
+      {
+        "date": "2026-09-11",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -47.49
+      },
+      {
+        "date": "2026-09-13",
+        "description": "Salary 09/2026",
+        "counterparty": "Murtal Services KG",
+        "amount": 3002.02
+      },
+      {
+        "date": "2026-09-15",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -40.97
+      },
+      {
+        "date": "2026-09-17",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -80.69
+      },
+      {
+        "date": "2026-09-18",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -107.44
+      },
+      {
+        "date": "2026-09-18",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -144.37
+      },
+      {
+        "date": "2026-09-20",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -77.73
+      },
+      {
+        "date": "2026-09-21",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -96.39
+      },
+      {
+        "date": "2026-09-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -42.83
+      },
+      {
+        "date": "2026-09-25",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -121.13
+      },
+      {
+        "date": "2026-09-27",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -39.12
+      }
+    ]
+  },
+  "bank_statement_seconds": 3.0
+}

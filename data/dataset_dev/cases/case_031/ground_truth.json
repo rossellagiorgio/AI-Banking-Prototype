@@ -1,0 +1,164 @@
+{
+  "case_id": "case_031",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "David Wagner",
+    "period": "2026-02",
+    "pay_date": "2026-02-13",
+    "base_salary": 4437.41,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 4437.41,
+    "social_security": 798.73,
+    "income_tax": 727.74,
+    "net_pay": 2910.94,
+    "payment_iban": "AT187072867908740640"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "David Wagner",
+    "iban": "AT187072867908740640",
+    "period": "2026-02",
+    "opening_balance": 14962.98,
+    "closing_balance": 15638.03,
+    "transactions": [
+      {
+        "date": "2026-02-02",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -154.85
+      },
+      {
+        "date": "2026-02-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -727.74
+      },
+      {
+        "date": "2026-02-03",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -67.67
+      },
+      {
+        "date": "2026-02-05",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -31.21
+      },
+      {
+        "date": "2026-02-06",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -120.7
+      },
+      {
+        "date": "2026-02-08",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -73.4
+      },
+      {
+        "date": "2026-02-12",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -71.52
+      },
+      {
+        "date": "2026-02-13",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -14.44
+      },
+      {
+        "date": "2026-02-13",
+        "description": "Salary 02/2026",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 2910.94
+      },
+      {
+        "date": "2026-02-14",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -60.79
+      },
+      {
+        "date": "2026-02-15",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -113.46
+      },
+      {
+        "date": "2026-02-16",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -46.5
+      },
+      {
+        "date": "2026-02-18",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -83.97
+      },
+      {
+        "date": "2026-02-22",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -22.61
+      },
+      {
+        "date": "2026-02-22",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -97.31
+      },
+      {
+        "date": "2026-02-23",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -85.88
+      },
+      {
+        "date": "2026-02-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -151.39
+      },
+      {
+        "date": "2026-02-24",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -131.4
+      },
+      {
+        "date": "2026-02-24",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -6.99
+      },
+      {
+        "date": "2026-02-25",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -153.67
+      },
+      {
+        "date": "2026-02-28",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -20.39
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-02-13",
+    "description": "Salary 02/2026",
+    "counterparty": "Steirerhof Hotels GmbH",
+    "amount": 2910.94
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "payslip_style": "en",
+  "statement_style": "en",
+  "statement_layout": "classic"
+}

@@ -1,0 +1,152 @@
+{
+  "case_id": "case_032",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Sarah Steiner",
+    "period": "2025-02",
+    "pay_date": "2025-02-13",
+    "base_salary": 4592.23,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 4592.23,
+    "social_security": 826.6,
+    "income_tax": 753.13,
+    "net_pay": 3012.5,
+    "payment_iban": "AT068871123564997526"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Sarah Steiner",
+    "iban": "AT068871123564997526",
+    "period": "2025-02",
+    "opening_balance": 2201.75,
+    "closing_balance": 2953.91,
+    "transactions": [
+      {
+        "date": "2025-02-02",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -76.54
+      },
+      {
+        "date": "2025-02-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -753.12
+      },
+      {
+        "date": "2025-02-04",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -155.01
+      },
+      {
+        "date": "2025-02-05",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -85.62
+      },
+      {
+        "date": "2025-02-05",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -147.41
+      },
+      {
+        "date": "2025-02-10",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -139.43
+      },
+      {
+        "date": "2025-02-10",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -74.44
+      },
+      {
+        "date": "2025-02-11",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -72.54
+      },
+      {
+        "date": "2025-02-12",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -130.15
+      },
+      {
+        "date": "2025-02-13",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -73.94
+      },
+      {
+        "date": "2025-02-13",
+        "description": "Salary 02/2025",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 3012.5
+      },
+      {
+        "date": "2025-02-15",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -140.07
+      },
+      {
+        "date": "2025-02-17",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -78.74
+      },
+      {
+        "date": "2025-02-18",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -74.67
+      },
+      {
+        "date": "2025-02-18",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -10.38
+      },
+      {
+        "date": "2025-02-21",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -65.24
+      },
+      {
+        "date": "2025-02-23",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -6.41
+      },
+      {
+        "date": "2025-02-28",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -156.51
+      },
+      {
+        "date": "2025-02-28",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -20.12
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-02-13",
+    "description": "Salary 02/2025",
+    "counterparty": "Alpenblick Logistik GmbH",
+    "amount": 3012.5
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "payslip_style": "eu",
+  "statement_style": "eu",
+  "statement_layout": "serif"
+}

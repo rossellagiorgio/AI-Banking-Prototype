@@ -1,0 +1,97 @@
+{
+  "case_id": "case_022",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Andreas Bauer",
+    "period": "2025-10",
+    "base_salary": 4181.69,
+    "special_payment": 0.0,
+    "gross_pay": 4181.69,
+    "net_pay": 2743.19,
+    "payment_iban": "AT954798967514239778"
+  },
+  "payslip_seconds": 1.2,
+  "bank_statement": {
+    "bank_name": "Wiener Kreditbank AG",
+    "account_holder": "Andreas Bauer",
+    "iban": "AT954798967514239778",
+    "period": "2025-10",
+    "opening_balance": 3201.37,
+    "closing_balance": 4517.55,
+    "transactions": [
+      {
+        "date": "2025-10-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -685.8
+      },
+      {
+        "date": "2025-10-05",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -24.56
+      },
+      {
+        "date": "2025-10-07",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -35.86
+      },
+      {
+        "date": "2025-10-13",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -150.93
+      },
+      {
+        "date": "2025-10-13",
+        "description": "Salary 10/2025",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 2743.19
+      },
+      {
+        "date": "2025-10-15",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -85.75
+      },
+      {
+        "date": "2025-10-17",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -109.69
+      },
+      {
+        "date": "2025-10-22",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -129.86
+      },
+      {
+        "date": "2025-10-23",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -55.82
+      },
+      {
+        "date": "2025-10-26",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -21.5
+      },
+      {
+        "date": "2025-10-26",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -86.66
+      },
+      {
+        "date": "2025-10-28",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -40.58
+      }
+    ]
+  },
+  "bank_statement_seconds": 127.8
+}

@@ -1,0 +1,78 @@
+{
+  "case_id": "case_005",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Julia Huber",
+    "period": "2025-06",
+    "pay_date": "2025-06-28",
+    "base_salary": 3650.0,
+    "special_payment": 3650.0,
+    "special_payment_label": "Holiday bonus (14th salary)",
+    "gross_pay": 7300.0,
+    "social_security": 1314.0,
+    "income_tax": 1197.2,
+    "net_pay": 4788.8,
+    "payment_iban": "AT473829973763116566"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Julia Huber",
+    "iban": "AT473829973763116566",
+    "period": "2025-06",
+    "opening_balance": 1399.07,
+    "closing_balance": 4454.53,
+    "transactions": [
+      {
+        "date": "2025-06-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -1436.64
+      },
+      {
+        "date": "2025-06-04",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -51.3
+      },
+      {
+        "date": "2025-06-07",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -56.59
+      },
+      {
+        "date": "2025-06-11",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -33.6
+      },
+      {
+        "date": "2025-06-14",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -37.03
+      },
+      {
+        "date": "2025-06-22",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -118.18
+      },
+      {
+        "date": "2025-06-28",
+        "description": "Salary 06/2025",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 4788.8
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-06-28",
+    "description": "Salary 06/2025",
+    "counterparty": "Donautal Software GmbH",
+    "amount": 4788.8
+  },
+  "anomalies": [],
+  "edge_case": "legit_special_payment",
+  "number_style": "eu"
+}

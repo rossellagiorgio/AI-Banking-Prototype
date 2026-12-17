@@ -1,0 +1,169 @@
+{
+  "case_id": "case_012",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Felix Moser",
+    "period": "2025-10",
+    "base_salary": 2765.13,
+    "special_payment": 0.0,
+    "gross_pay": 2765.13,
+    "net_pay": 1813.93,
+    "payment_iban": "AT260038639352709897"
+  },
+  "payslip_seconds": 7.7,
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Felix Moser",
+    "iban": "AT260038639352709897",
+    "period": "2025-10",
+    "opening_balance": 5442.86,
+    "closing_balance": 5113.41,
+    "transactions": [
+      {
+        "date": "2025-10-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -453.48
+      },
+      {
+        "date": "2025-10-03",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -95.03
+      },
+      {
+        "date": "2025-10-04",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -55.96
+      },
+      {
+        "date": "2025-10-05",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -49.51
+      },
+      {
+        "date": "2025-10-08",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -53.37
+      },
+      {
+        "date": "2025-10-09",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -50.82
+      },
+      {
+        "date": "2025-10-11",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -119.23
+      },
+      {
+        "date": "2025-10-11",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -109.12
+      },
+      {
+        "date": "2025-10-12",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -36.67
+      },
+      {
+        "date": "2025-10-13",
+        "description": "Salary 10/2025",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 1813.93
+      },
+      {
+        "date": "2025-10-15",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -71.84
+      },
+      {
+        "date": "2025-10-16",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -30.09
+      },
+      {
+        "date": "2025-10-17",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -55.26
+      },
+      {
+        "date": "2025-10-18",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -32.3
+      },
+      {
+        "date": "2025-10-19",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -73.0
+      },
+      {
+        "date": "2025-10-19",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -147.99
+      },
+      {
+        "date": "2025-10-22",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -53.08
+      },
+      {
+        "date": "2025-10-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -68.96
+      },
+      {
+        "date": "2025-10-25",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -123.4
+      },
+      {
+        "date": "2025-10-26",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -140.9
+      },
+      {
+        "date": "2025-10-27",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -128.21
+      },
+      {
+        "date": "2025-10-28",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -151.0
+      },
+      {
+        "date": "2025-10-28",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -4.52
+      },
+      {
+        "date": "2025-10-28",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -39.64
+      }
+    ]
+  },
+  "bank_statement_seconds": 5.6
+}

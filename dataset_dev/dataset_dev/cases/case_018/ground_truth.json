@@ -1,0 +1,102 @@
+{
+  "case_id": "case_018",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Sarah Steiner",
+    "period": "2026-05",
+    "pay_date": "2026-05-28",
+    "base_salary": 4400.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 4400.0,
+    "social_security": 792.0,
+    "income_tax": 721.6,
+    "net_pay": 2886.4,
+    "payment_iban": "AT990913341232812067"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Sarah Steiner",
+    "iban": "AT990913341232812067",
+    "period": "2026-05",
+    "opening_balance": 4156.35,
+    "closing_balance": 5813.77,
+    "transactions": [
+      {
+        "date": "2026-05-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -865.92
+      },
+      {
+        "date": "2026-05-06",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -73.43
+      },
+      {
+        "date": "2026-05-07",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -18.2
+      },
+      {
+        "date": "2026-05-08",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -95.6
+      },
+      {
+        "date": "2026-05-08",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -22.13
+      },
+      {
+        "date": "2026-05-09",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -13.21
+      },
+      {
+        "date": "2026-05-10",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -37.51
+      },
+      {
+        "date": "2026-05-16",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -8.75
+      },
+      {
+        "date": "2026-05-21",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -81.04
+      },
+      {
+        "date": "2026-05-28",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -13.19
+      },
+      {
+        "date": "2026-05-28",
+        "description": "Salary 05/2026",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 2886.4
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-05-28",
+    "description": "Salary 05/2026",
+    "counterparty": "Kaiserwald Bau AG",
+    "amount": 2886.4
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "number_style": "eu"
+}

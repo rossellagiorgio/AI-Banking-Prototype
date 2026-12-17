@@ -1,0 +1,84 @@
+{
+  "case_id": "case_015",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Laura Wagner",
+    "period": "2025-08",
+    "pay_date": "2025-08-28",
+    "base_salary": 2350.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 2350.0,
+    "social_security": 423.0,
+    "income_tax": 385.4,
+    "net_pay": 1541.6,
+    "payment_iban": "AT831002509086597134"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Laura Wagner",
+    "iban": "AT831002509086597134",
+    "period": "2025-08",
+    "opening_balance": 2858.41,
+    "closing_balance": 3492.44,
+    "transactions": [
+      {
+        "date": "2025-08-01",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -11.95
+      },
+      {
+        "date": "2025-08-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -462.48
+      },
+      {
+        "date": "2025-08-04",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -119.9
+      },
+      {
+        "date": "2025-08-05",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -84.88
+      },
+      {
+        "date": "2025-08-15",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -35.68
+      },
+      {
+        "date": "2025-08-16",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -87.47
+      },
+      {
+        "date": "2025-08-26",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -105.21
+      },
+      {
+        "date": "2025-08-28",
+        "description": "Salary 08/2025",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 1541.6
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-08-28",
+    "description": "Salary 08/2025",
+    "counterparty": "Alpenblick Logistik GmbH",
+    "amount": 1541.6
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "number_style": "en"
+}

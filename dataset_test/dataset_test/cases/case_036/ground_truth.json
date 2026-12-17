@@ -1,0 +1,84 @@
+{
+  "case_id": "case_036",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Felix Huber",
+    "period": "2025-05",
+    "pay_date": "2025-05-28",
+    "base_salary": 2850.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 2850.0,
+    "social_security": 513.0,
+    "income_tax": 467.4,
+    "net_pay": 1869.6,
+    "payment_iban": "AT193062061175381760"
+  },
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Felix Huber",
+    "iban": "AT193062061175381760",
+    "period": "2025-05",
+    "opening_balance": 1844.36,
+    "closing_balance": 2785.04,
+    "transactions": [
+      {
+        "date": "2025-05-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -560.88
+      },
+      {
+        "date": "2025-05-06",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -38.26
+      },
+      {
+        "date": "2025-05-19",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -64.52
+      },
+      {
+        "date": "2025-05-22",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -74.57
+      },
+      {
+        "date": "2025-05-25",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -93.79
+      },
+      {
+        "date": "2025-05-27",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -33.94
+      },
+      {
+        "date": "2025-05-28",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -62.96
+      },
+      {
+        "date": "2025-05-28",
+        "description": "Salary 05/2025",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 1869.6
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-05-28",
+    "description": "Salary 05/2025",
+    "counterparty": "Steirerhof Hotels GmbH",
+    "amount": 1869.6
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "number_style": "eu"
+}

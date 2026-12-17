@@ -1,0 +1,109 @@
+{
+  "case_id": "case_020",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Anna Steiner",
+    "period": "2026-10",
+    "base_salary": 2720.5,
+    "special_payment": 0.0,
+    "gross_pay": 2720.5,
+    "net_pay": 1784.65,
+    "payment_iban": "AT535218188355231243"
+  },
+  "payslip_seconds": 1.1,
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Anna Steiner",
+    "iban": "AT535218188355231243",
+    "period": "2026-10",
+    "opening_balance": 11184.7,
+    "closing_balance": 11704.64,
+    "transactions": [
+      {
+        "date": "2026-10-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -446.16
+      },
+      {
+        "date": "2026-10-03",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -70.54
+      },
+      {
+        "date": "2026-10-10",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -93.67
+      },
+      {
+        "date": "2026-10-12",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -13.5
+      },
+      {
+        "date": "2026-10-12",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -13.89
+      },
+      {
+        "date": "2026-10-13",
+        "description": "Salary 10/2026",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 1784.65
+      },
+      {
+        "date": "2026-10-15",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -145.24
+      },
+      {
+        "date": "2026-10-15",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -7.83
+      },
+      {
+        "date": "2026-10-19",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -100.47
+      },
+      {
+        "date": "2026-10-20",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -135.96
+      },
+      {
+        "date": "2026-10-21",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -25.4
+      },
+      {
+        "date": "2026-10-25",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -13.68
+      },
+      {
+        "date": "2026-10-25",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -78.59
+      },
+      {
+        "date": "2026-10-25",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -119.78
+      }
+    ]
+  },
+  "bank_statement_seconds": 2.1
+}

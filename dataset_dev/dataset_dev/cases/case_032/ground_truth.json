@@ -1,0 +1,102 @@
+{
+  "case_id": "case_032",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Stefan Mayer",
+    "period": "2025-10",
+    "pay_date": "2025-10-28",
+    "base_salary": 3600.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3600.0,
+    "social_security": 648.0,
+    "income_tax": 590.4,
+    "net_pay": 2361.6,
+    "payment_iban": "AT793597820715182037"
+  },
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Stefan Mayer",
+    "iban": "AT793597820715182037",
+    "period": "2025-10",
+    "opening_balance": 1879.14,
+    "closing_balance": 3062.88,
+    "transactions": [
+      {
+        "date": "2025-10-02",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -79.44
+      },
+      {
+        "date": "2025-10-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -708.48
+      },
+      {
+        "date": "2025-10-03",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -15.87
+      },
+      {
+        "date": "2025-10-12",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -49.55
+      },
+      {
+        "date": "2025-10-17",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -23.26
+      },
+      {
+        "date": "2025-10-19",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -21.26
+      },
+      {
+        "date": "2025-10-20",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -43.34
+      },
+      {
+        "date": "2025-10-22",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -37.68
+      },
+      {
+        "date": "2025-10-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -115.91
+      },
+      {
+        "date": "2025-10-25",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -83.07
+      },
+      {
+        "date": "2025-10-28",
+        "description": "Salary 10/2025",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 2361.6
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-10-28",
+    "description": "Salary 10/2025",
+    "counterparty": "Alpenblick Logistik GmbH",
+    "amount": 2361.6
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "number_style": "eu"
+}

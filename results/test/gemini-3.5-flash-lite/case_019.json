@@ -1,0 +1,109 @@
+{
+  "case_id": "case_019",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "David Berger",
+    "period": "2025-10",
+    "base_salary": 4967.91,
+    "special_payment": 0.0,
+    "gross_pay": 4967.91,
+    "net_pay": 3258.95,
+    "payment_iban": "AT511254152065680260"
+  },
+  "payslip_seconds": 1.2,
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "David Berger",
+    "iban": "AT511254152065680260",
+    "period": "2025-10",
+    "opening_balance": 14785.02,
+    "closing_balance": 16187.38,
+    "transactions": [
+      {
+        "date": "2025-10-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -814.74
+      },
+      {
+        "date": "2025-10-03",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -69.31
+      },
+      {
+        "date": "2025-10-04",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -112.37
+      },
+      {
+        "date": "2025-10-06",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -115.77
+      },
+      {
+        "date": "2025-10-08",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -119.03
+      },
+      {
+        "date": "2025-10-12",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -46.13
+      },
+      {
+        "date": "2025-10-13",
+        "description": "Salary 10/2025",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 3258.95
+      },
+      {
+        "date": "2025-10-14",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -40.21
+      },
+      {
+        "date": "2025-10-20",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -128.03
+      },
+      {
+        "date": "2025-10-20",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -108.28
+      },
+      {
+        "date": "2025-10-22",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -68.4
+      },
+      {
+        "date": "2025-10-22",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -28.47
+      },
+      {
+        "date": "2025-10-25",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -92.85
+      },
+      {
+        "date": "2025-10-28",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -113.0
+      }
+    ]
+  },
+  "bank_statement_seconds": 122.8
+}

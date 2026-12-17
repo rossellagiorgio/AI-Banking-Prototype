@@ -1,0 +1,160 @@
+{
+  "bank_name": "Harbour Bank",
+  "account_holder": "Jean Morin",
+  "iban": "67324-673-9893968",
+  "period": "2025-01",
+  "opening_balance": 10750.0,
+  "closing_balance": 11133.6,
+  "transactions": [
+    {
+      "date": "2025-01-02",
+      "description": "SKIP PLATS",
+      "counterparty": "SKIP PLATS",
+      "amount": -151.3
+    },
+    {
+      "date": "2025-01-02",
+      "description": "DEPOT DIRECT SALAIRE",
+      "counterparty": null,
+      "amount": 10.33
+    },
+    {
+      "date": "2025-01-03",
+      "description": "AMAZON.CA",
+      "counterparty": "AMAZON.CA",
+      "amount": -1200.45
+    },
+    {
+      "date": "2025-01-06",
+      "description": "DEPOT PAIE",
+      "counterparty": null,
+      "amount": 101.15
+    },
+    {
+      "date": "2025-01-06",
+      "description": "PETRO-CANADA",
+      "counterparty": "PETRO-CANADA",
+      "amount": -29.69
+    },
+    {
+      "date": "2025-01-06",
+      "description": "SPOTIFY CA",
+      "counterparty": "SPOTIFY CA",
+      "amount": -541.27
+    },
+    {
+      "date": "2025-01-07",
+      "description": "METRO EPICERIE",
+      "counterparty": "METRO EPICERIE",
+      "amount": -712.2
+    },
+    {
+      "date": "2025-01-09",
+      "description": "PHARMAPRIX",
+      "counterparty": "PHARMAPRIX",
+      "amount": -323.62
+    },
+    {
+      "date": "2025-01-09",
+      "description": "HYDRO-QUEBEC",
+      "counterparty": "HYDRO-QUEBEC",
+      "amount": -588.27
+    },
+    {
+      "date": "2025-01-11",
+      "description": "CANADIAN TIRE",
+      "counterparty": "CANADIAN TIRE",
+      "amount": -18.7
+    },
+    {
+      "date": "2025-01-12",
+      "description": "MAGASIN VÊTEMENTS",
+      "counterparty": "MAGASIN VÊTEMENTS",
+      "amount": -100.28
+    },
+    {
+      "date": "2025-01-12",
+      "description": "INTERETS GAGNES",
+      "counterparty": null,
+      "amount": 31.46
+    },
+    {
+      "date": "2025-01-13",
+      "description": "DEPOT DIRECT SALAIRE",
+      "counterparty": null,
+      "amount": 33.97
+    },
+    {
+      "date": "2025-01-14",
+      "description": "STM MONTREAL",
+      "counterparty": "STM MONTREAL",
+      "amount": -567.79
+    },
+    {
+      "date": "2025-01-14",
+      "description": "VIREMENT INTERAC RECU",
+      "counterparty": null,
+      "amount": 66.64
+    },
+    {
+      "date": "2025-01-16",
+      "description": "STARBUCKS CAFE",
+      "counterparty": "STARBUCKS CAFE",
+      "amount": -84.98
+    },
+    {
+      "date": "2025-01-16",
+      "description": "VIREMENT ELECTRONIQUE RECU",
+      "counterparty": null,
+      "amount": 125.28
+    },
+    {
+      "date": "2025-01-19",
+      "description": "TIM HORTONS",
+      "counterparty": "TIM HORTONS",
+      "amount": -72.92
+    },
+    {
+      "date": "2025-01-20",
+      "description": "DEPOT PAIE",
+      "counterparty": null,
+      "amount": 6900.98
+    },
+    {
+      "date": "2025-01-21",
+      "description": "UBER COURSE",
+      "counterparty": "UBER COURSE",
+      "amount": -1895.8
+    },
+    {
+      "date": "2025-01-23",
+      "description": "LA BAIE",
+      "counterparty": "LA BAIE",
+      "amount": -88.96
+    },
+    {
+      "date": "2025-01-24",
+      "description": "TIM HORTONS",
+      "counterparty": "TIM HORTONS",
+      "amount": -53.5
+    },
+    {
+      "date": "2025-01-25",
+      "description": "APPLE.COM/BILL",
+      "counterparty": "APPLE.COM/BILL",
+      "amount": -17.26
+    },
+    {
+      "date": "2025-01-26",
+      "description": "GAZ METRO",
+      "counterparty": "GAZ METRO",
+      "amount": -422.11
+    },
+    {
+      "date": "2025-01-26",
+      "description": "NETFLIX.COM",
+      "counterparty": "NETFLIX.COM",
+      "amount": -17.11
+    }
+  ]
+}

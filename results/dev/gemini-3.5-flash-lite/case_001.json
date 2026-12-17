@@ -1,0 +1,145 @@
+{
+  "case_id": "case_001",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Laura Weber",
+    "period": "2025-10",
+    "base_salary": 4011.18,
+    "special_payment": 0.0,
+    "gross_pay": 4011.18,
+    "net_pay": 2631.34,
+    "payment_iban": "AT379402654235116155"
+  },
+  "payslip_seconds": 0.9,
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Laura Weber",
+    "iban": "AT379402654235116155",
+    "period": "2025-10",
+    "opening_balance": 5387.17,
+    "closing_balance": 5569.04,
+    "transactions": [
+      {
+        "date": "2025-10-02",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -64.18
+      },
+      {
+        "date": "2025-10-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -657.84
+      },
+      {
+        "date": "2025-10-03",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -143.54
+      },
+      {
+        "date": "2025-10-04",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -14.21
+      },
+      {
+        "date": "2025-10-08",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -154.71
+      },
+      {
+        "date": "2025-10-10",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -97.87
+      },
+      {
+        "date": "2025-10-12",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -105.88
+      },
+      {
+        "date": "2025-10-13",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -72.28
+      },
+      {
+        "date": "2025-10-13",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -155.38
+      },
+      {
+        "date": "2025-10-13",
+        "description": "Salary 10/2025",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 2328.64
+      },
+      {
+        "date": "2025-10-20",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -28.53
+      },
+      {
+        "date": "2025-10-21",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -88.33
+      },
+      {
+        "date": "2025-10-22",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -132.64
+      },
+      {
+        "date": "2025-10-23",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -9.1
+      },
+      {
+        "date": "2025-10-23",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -102.45
+      },
+      {
+        "date": "2025-10-24",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -27.33
+      },
+      {
+        "date": "2025-10-25",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -37.5
+      },
+      {
+        "date": "2025-10-27",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -27.21
+      },
+      {
+        "date": "2025-10-28",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -91.49
+      },
+      {
+        "date": "2025-10-28",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -136.3
+      }
+    ]
+  },
+  "bank_statement_seconds": 3.0
+}

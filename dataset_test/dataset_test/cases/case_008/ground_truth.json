@@ -1,0 +1,102 @@
+{
+  "case_id": "case_008",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Andreas Huber",
+    "period": "2025-11",
+    "pay_date": "2025-11-28",
+    "base_salary": 5100.0,
+    "special_payment": 5100.0,
+    "special_payment_label": "Christmas bonus (13th salary)",
+    "gross_pay": 10200.0,
+    "social_security": 1836.0,
+    "income_tax": 1672.8,
+    "net_pay": 6691.2,
+    "payment_iban": "AT672419089383544467"
+  },
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Andreas Huber",
+    "iban": "AT672419089383544467",
+    "period": "2025-11",
+    "opening_balance": 4794.5,
+    "closing_balance": 8805.58,
+    "transactions": [
+      {
+        "date": "2025-11-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -2007.36
+      },
+      {
+        "date": "2025-11-04",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -110.91
+      },
+      {
+        "date": "2025-11-09",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -114.86
+      },
+      {
+        "date": "2025-11-18",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -12.28
+      },
+      {
+        "date": "2025-11-19",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -100.37
+      },
+      {
+        "date": "2025-11-22",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -95.57
+      },
+      {
+        "date": "2025-11-24",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -30.32
+      },
+      {
+        "date": "2025-11-25",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -81.71
+      },
+      {
+        "date": "2025-11-26",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -38.95
+      },
+      {
+        "date": "2025-11-26",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -87.79
+      },
+      {
+        "date": "2025-11-28",
+        "description": "Salary 11/2025",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 6691.2
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-11-28",
+    "description": "Salary 11/2025",
+    "counterparty": "Alpenblick Logistik GmbH",
+    "amount": 6691.2
+  },
+  "anomalies": [],
+  "edge_case": "legit_special_payment",
+  "number_style": "en"
+}

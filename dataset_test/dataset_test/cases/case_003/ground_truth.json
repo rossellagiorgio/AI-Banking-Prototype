@@ -1,0 +1,111 @@
+{
+  "case_id": "case_003",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Laura Weber",
+    "period": "2025-01",
+    "pay_date": "2025-01-28",
+    "base_salary": 2500.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 2500.0,
+    "social_security": 450.0,
+    "income_tax": 410.0,
+    "net_pay": 1640.0,
+    "payment_iban": "AT871506730147837431"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Laura Weber",
+    "iban": "AT871506730147837431",
+    "period": "2025-01",
+    "opening_balance": 3229.95,
+    "closing_balance": 3796.54,
+    "transactions": [
+      {
+        "date": "2025-01-02",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -17.47
+      },
+      {
+        "date": "2025-01-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -492.0
+      },
+      {
+        "date": "2025-01-10",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -75.13
+      },
+      {
+        "date": "2025-01-14",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -108.6
+      },
+      {
+        "date": "2025-01-14",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -107.95
+      },
+      {
+        "date": "2025-01-15",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -80.51
+      },
+      {
+        "date": "2025-01-18",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -34.1
+      },
+      {
+        "date": "2025-01-18",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -53.89
+      },
+      {
+        "date": "2025-01-23",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -13.0
+      },
+      {
+        "date": "2025-01-27",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -90.76
+      },
+      {
+        "date": "2025-01-28",
+        "description": "Salary 01/2025",
+        "counterparty": "Nordalp Consulting GmbH",
+        "amount": 1640.0
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-01-28",
+    "description": "Salary 01/2025",
+    "counterparty": "Nordalp Consulting GmbH",
+    "amount": 1640.0
+  },
+  "anomalies": [
+    {
+      "type": "payer_mismatch",
+      "description": "Salary credit comes from a company other than the employer.",
+      "details": {
+        "payslip_employer": "Alpenblick Logistik GmbH",
+        "statement_payer": "Nordalp Consulting GmbH"
+      }
+    }
+  ],
+  "edge_case": null,
+  "number_style": "eu"
+}

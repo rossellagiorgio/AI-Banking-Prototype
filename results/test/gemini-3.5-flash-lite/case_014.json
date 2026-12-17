@@ -1,0 +1,97 @@
+{
+  "case_id": "case_014",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Julia Hofer",
+    "period": "2025-02",
+    "base_salary": 4708.0,
+    "special_payment": 0.0,
+    "gross_pay": 4708.0,
+    "net_pay": 3088.45,
+    "payment_iban": "AT140819395379855235"
+  },
+  "payslip_seconds": 1.1,
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Julia Hofer",
+    "iban": "AT140819395379855235",
+    "period": "2025-02",
+    "opening_balance": 6477.02,
+    "closing_balance": 7830.14,
+    "transactions": [
+      {
+        "date": "2025-02-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -772.11
+      },
+      {
+        "date": "2025-02-04",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -131.9
+      },
+      {
+        "date": "2025-02-05",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -130.08
+      },
+      {
+        "date": "2025-02-08",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -60.18
+      },
+      {
+        "date": "2025-02-08",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -4.45
+      },
+      {
+        "date": "2025-02-11",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -92.65
+      },
+      {
+        "date": "2025-02-13",
+        "description": "Salary 02/2025",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 3088.45
+      },
+      {
+        "date": "2025-02-15",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -126.4
+      },
+      {
+        "date": "2025-02-18",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -132.37
+      },
+      {
+        "date": "2025-02-22",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -130.59
+      },
+      {
+        "date": "2025-02-26",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -106.8
+      },
+      {
+        "date": "2025-02-27",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -47.8
+      }
+    ]
+  },
+  "bank_statement_seconds": 3.9
+}

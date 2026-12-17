@@ -1,0 +1,127 @@
+{
+  "case_id": "case_021",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Sarah Fischer",
+    "period": "2025-09",
+    "base_salary": 4029.42,
+    "special_payment": 0.0,
+    "gross_pay": 4029.42,
+    "net_pay": 2643.3,
+    "payment_iban": "AT597820715182037788"
+  },
+  "payslip_seconds": 0.9,
+  "bank_statement": {
+    "bank_name": "Wiener Kreditbank AG",
+    "account_holder": "Sarah Fischer",
+    "iban": "AT597820715182037788",
+    "period": "2025-09",
+    "opening_balance": 1690.56,
+    "closing_balance": 2285.18,
+    "transactions": [
+      {
+        "date": "2025-09-02",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -102.33
+      },
+      {
+        "date": "2025-09-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -660.83
+      },
+      {
+        "date": "2025-09-03",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -16.65
+      },
+      {
+        "date": "2025-09-10",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -60.39
+      },
+      {
+        "date": "2025-09-12",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -62.05
+      },
+      {
+        "date": "2025-09-12",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -151.99
+      },
+      {
+        "date": "2025-09-13",
+        "description": "Salary 09/2025",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 2643.3
+      },
+      {
+        "date": "2025-09-19",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -23.92
+      },
+      {
+        "date": "2025-09-20",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -53.67
+      },
+      {
+        "date": "2025-09-20",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -147.39
+      },
+      {
+        "date": "2025-09-22",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -46.04
+      },
+      {
+        "date": "2025-09-22",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -130.49
+      },
+      {
+        "date": "2025-09-23",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -62.75
+      },
+      {
+        "date": "2025-09-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -151.48
+      },
+      {
+        "date": "2025-09-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -143.43
+      },
+      {
+        "date": "2025-09-25",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -107.23
+      },
+      {
+        "date": "2025-09-26",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -128.04
+      }
+    ]
+  },
+  "bank_statement_seconds": 2.6
+}

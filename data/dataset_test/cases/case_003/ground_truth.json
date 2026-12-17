@@ -1,0 +1,110 @@
+{
+  "case_id": "case_003",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Felix Weber",
+    "period": "2026-06",
+    "pay_date": "2026-06-13",
+    "base_salary": 2879.49,
+    "special_payment": 2879.49,
+    "special_payment_label": "Holiday bonus (14th salary)",
+    "gross_pay": 5758.98,
+    "social_security": 1036.62,
+    "income_tax": 944.47,
+    "net_pay": 3777.89,
+    "payment_iban": "AT302761647988288441"
+  },
+  "bank_statement": {
+    "bank_name": "Wiener Kreditbank AG",
+    "account_holder": "Felix Weber",
+    "iban": "AT302761647988288441",
+    "period": "2026-06",
+    "opening_balance": 1784.86,
+    "closing_balance": 3804.48,
+    "transactions": [
+      {
+        "date": "2026-06-01",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -72.81
+      },
+      {
+        "date": "2026-06-02",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -139.47
+      },
+      {
+        "date": "2026-06-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -944.47
+      },
+      {
+        "date": "2026-06-03",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -35.68
+      },
+      {
+        "date": "2026-06-09",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -26.87
+      },
+      {
+        "date": "2026-06-09",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -45.1
+      },
+      {
+        "date": "2026-06-09",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -79.88
+      },
+      {
+        "date": "2026-06-13",
+        "description": "Salary 06/2026",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 3777.89
+      },
+      {
+        "date": "2026-06-14",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -107.59
+      },
+      {
+        "date": "2026-06-14",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -126.74
+      },
+      {
+        "date": "2026-06-22",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -119.17
+      },
+      {
+        "date": "2026-06-28",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -60.49
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-06-13",
+    "description": "Salary 06/2026",
+    "counterparty": "Steirerhof Hotels GmbH",
+    "amount": 3777.89
+  },
+  "anomalies": [],
+  "edge_case": "legit_special_payment",
+  "payslip_style": "en",
+  "statement_style": "eu",
+  "statement_layout": "modern"
+}

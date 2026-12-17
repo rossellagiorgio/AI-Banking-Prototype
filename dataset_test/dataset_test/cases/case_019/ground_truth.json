@@ -1,0 +1,99 @@
+{
+  "case_id": "case_019",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Sarah Weber",
+    "period": "2025-02",
+    "pay_date": "2025-02-28",
+    "base_salary": 2650.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 2650.0,
+    "social_security": 477.0,
+    "income_tax": 434.6,
+    "net_pay": 1738.4,
+    "payment_iban": "AT049206275649564536"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "David Steiner",
+    "iban": "AT049206275649564536",
+    "period": "2025-02",
+    "opening_balance": 1336.77,
+    "closing_balance": 2080.23,
+    "transactions": [
+      {
+        "date": "2025-02-01",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -36.41
+      },
+      {
+        "date": "2025-02-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -521.52
+      },
+      {
+        "date": "2025-02-13",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -20.22
+      },
+      {
+        "date": "2025-02-13",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -52.24
+      },
+      {
+        "date": "2025-02-17",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -115.99
+      },
+      {
+        "date": "2025-02-23",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -52.1
+      },
+      {
+        "date": "2025-02-23",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -110.55
+      },
+      {
+        "date": "2025-02-23",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -85.91
+      },
+      {
+        "date": "2025-02-28",
+        "description": "Salary 02/2025",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 1738.4
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-02-28",
+    "description": "Salary 02/2025",
+    "counterparty": "Alpenblick Logistik GmbH",
+    "amount": 1738.4
+  },
+  "anomalies": [
+    {
+      "type": "name_mismatch",
+      "description": "Account holder differs from the employee.",
+      "details": {
+        "payslip_employee": "Sarah Weber",
+        "statement_holder": "David Steiner"
+      }
+    }
+  ],
+  "edge_case": null,
+  "number_style": "en"
+}

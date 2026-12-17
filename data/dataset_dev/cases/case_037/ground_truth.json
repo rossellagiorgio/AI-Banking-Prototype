@@ -1,0 +1,122 @@
+{
+  "case_id": "case_037",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Julia Berger",
+    "period": "2025-05",
+    "pay_date": "2025-05-13",
+    "base_salary": 5191.79,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 5191.79,
+    "social_security": 934.52,
+    "income_tax": 851.45,
+    "net_pay": 3405.82,
+    "payment_iban": "AT752654793564651939"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Julia Berger",
+    "iban": "AT752654793564651939",
+    "period": "2025-05",
+    "opening_balance": 9564.47,
+    "closing_balance": 11216.56,
+    "transactions": [
+      {
+        "date": "2025-05-02",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -110.75
+      },
+      {
+        "date": "2025-05-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -851.46
+      },
+      {
+        "date": "2025-05-05",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -48.94
+      },
+      {
+        "date": "2025-05-07",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -125.64
+      },
+      {
+        "date": "2025-05-09",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -25.89
+      },
+      {
+        "date": "2025-05-13",
+        "description": "Salary 05/2025",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 3405.82
+      },
+      {
+        "date": "2025-05-14",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -13.46
+      },
+      {
+        "date": "2025-05-18",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -145.14
+      },
+      {
+        "date": "2025-05-20",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -92.25
+      },
+      {
+        "date": "2025-05-22",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -6.17
+      },
+      {
+        "date": "2025-05-24",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -148.16
+      },
+      {
+        "date": "2025-05-27",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -12.72
+      },
+      {
+        "date": "2025-05-28",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -106.31
+      },
+      {
+        "date": "2025-05-28",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -66.84
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-05-13",
+    "description": "Salary 05/2025",
+    "counterparty": "Donautal Software GmbH",
+    "amount": 3405.82
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "payslip_style": "en",
+  "statement_style": "en",
+  "statement_layout": "classic"
+}

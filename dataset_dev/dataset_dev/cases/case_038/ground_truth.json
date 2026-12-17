@@ -1,0 +1,111 @@
+{
+  "case_id": "case_038",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Lena Gruber",
+    "period": "2026-07",
+    "pay_date": "2026-07-28",
+    "base_salary": 3350.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3350.0,
+    "social_security": 603.0,
+    "income_tax": 549.4,
+    "net_pay": 2197.6,
+    "payment_iban": "AT964016582029702135"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Lena Gruber",
+    "iban": "AT964016582029702135",
+    "period": "2026-07",
+    "opening_balance": 4982.55,
+    "closing_balance": 6064.44,
+    "transactions": [
+      {
+        "date": "2026-07-02",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -22.65
+      },
+      {
+        "date": "2026-07-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -659.28
+      },
+      {
+        "date": "2026-07-04",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -89.6
+      },
+      {
+        "date": "2026-07-09",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -56.32
+      },
+      {
+        "date": "2026-07-15",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -47.78
+      },
+      {
+        "date": "2026-07-16",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -49.5
+      },
+      {
+        "date": "2026-07-17",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -50.77
+      },
+      {
+        "date": "2026-07-18",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -35.1
+      },
+      {
+        "date": "2026-07-21",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -33.71
+      },
+      {
+        "date": "2026-07-25",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -71.0
+      },
+      {
+        "date": "2026-07-28",
+        "description": "Salary 07/2026",
+        "counterparty": "Murtal Services KG",
+        "amount": 2197.6
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-07-28",
+    "description": "Salary 07/2026",
+    "counterparty": "Murtal Services KG",
+    "amount": 2197.6
+  },
+  "anomalies": [
+    {
+      "type": "payer_mismatch",
+      "description": "Salary credit comes from a company other than the employer.",
+      "details": {
+        "payslip_employer": "Kaiserwald Bau AG",
+        "statement_payer": "Murtal Services KG"
+      }
+    }
+  ],
+  "edge_case": null,
+  "number_style": "eu"
+}

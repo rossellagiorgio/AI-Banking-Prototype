@@ -1,0 +1,115 @@
+{
+  "case_id": "case_004",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Laura Pichler",
+    "period": "2026-03",
+    "base_salary": 2403.88,
+    "special_payment": 0.0,
+    "gross_pay": 2403.88,
+    "net_pay": 1576.94,
+    "payment_iban": "AT098050097882081219"
+  },
+  "payslip_seconds": 1.1,
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Laura Pichler",
+    "iban": "AT098050097882081219",
+    "period": "2026-03",
+    "opening_balance": 2058.37,
+    "closing_balance": 2266.48,
+    "transactions": [
+      {
+        "date": "2026-03-02",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -14.71
+      },
+      {
+        "date": "2026-03-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -394.24
+      },
+      {
+        "date": "2026-03-03",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -35.04
+      },
+      {
+        "date": "2026-03-03",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -59.28
+      },
+      {
+        "date": "2026-03-09",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -146.66
+      },
+      {
+        "date": "2026-03-10",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -51.01
+      },
+      {
+        "date": "2026-03-11",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -33.66
+      },
+      {
+        "date": "2026-03-13",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -147.95
+      },
+      {
+        "date": "2026-03-13",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -106.11
+      },
+      {
+        "date": "2026-03-13",
+        "description": "Salary 03/2026",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 1576.94
+      },
+      {
+        "date": "2026-03-19",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -91.73
+      },
+      {
+        "date": "2026-03-20",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -156.39
+      },
+      {
+        "date": "2026-03-22",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -89.61
+      },
+      {
+        "date": "2026-03-23",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -39.0
+      },
+      {
+        "date": "2026-03-25",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -3.44
+      }
+    ]
+  },
+  "bank_statement_seconds": 2.4
+}

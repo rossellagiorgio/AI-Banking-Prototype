@@ -1,0 +1,109 @@
+{
+  "case_id": "case_005",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "David Fischer",
+    "period": "2026-09",
+    "base_salary": 3617.58,
+    "special_payment": 0.0,
+    "gross_pay": 3617.58,
+    "net_pay": 2373.14,
+    "payment_iban": "AT564076538235660056"
+  },
+  "payslip_seconds": 1.0,
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "David Fischer",
+    "iban": "AT564076538235660056",
+    "period": "2026-09",
+    "opening_balance": 6719.83,
+    "closing_balance": 7366.38,
+    "transactions": [
+      {
+        "date": "2026-09-01",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -141.27
+      },
+      {
+        "date": "2026-09-02",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -62.53
+      },
+      {
+        "date": "2026-09-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -593.28
+      },
+      {
+        "date": "2026-09-06",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -154.1
+      },
+      {
+        "date": "2026-09-11",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -105.97
+      },
+      {
+        "date": "2026-09-12",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -79.23
+      },
+      {
+        "date": "2026-09-13",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -10.85
+      },
+      {
+        "date": "2026-09-13",
+        "description": "Salary 09/2026",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 2373.14
+      },
+      {
+        "date": "2026-09-15",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -63.81
+      },
+      {
+        "date": "2026-09-15",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -62.67
+      },
+      {
+        "date": "2026-09-19",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -58.81
+      },
+      {
+        "date": "2026-09-21",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -128.14
+      },
+      {
+        "date": "2026-09-22",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -154.07
+      },
+      {
+        "date": "2026-09-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -111.86
+      }
+    ]
+  },
+  "bank_statement_seconds": 2.1
+}

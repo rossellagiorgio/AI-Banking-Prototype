@@ -1,0 +1,90 @@
+{
+  "case_id": "case_001",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Laura Bauer",
+    "period": "2026-06",
+    "pay_date": "2026-06-28",
+    "base_salary": 4050.0,
+    "special_payment": 4050.0,
+    "special_payment_label": "Holiday bonus (14th salary)",
+    "gross_pay": 8100.0,
+    "social_security": 1458.0,
+    "income_tax": 1328.4,
+    "net_pay": 5313.6,
+    "payment_iban": "AT819600133890838637"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Laura Bauer",
+    "iban": "AT819600133890838637",
+    "period": "2026-06",
+    "opening_balance": 799.17,
+    "closing_balance": 4186.79,
+    "transactions": [
+      {
+        "date": "2026-06-02",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -57.83
+      },
+      {
+        "date": "2026-06-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -1594.08
+      },
+      {
+        "date": "2026-06-06",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -53.6
+      },
+      {
+        "date": "2026-06-09",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -29.76
+      },
+      {
+        "date": "2026-06-12",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -35.42
+      },
+      {
+        "date": "2026-06-13",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -46.28
+      },
+      {
+        "date": "2026-06-25",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -16.75
+      },
+      {
+        "date": "2026-06-26",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -92.26
+      },
+      {
+        "date": "2026-06-28",
+        "description": "Salary 06/2026",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 5313.6
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-06-28",
+    "description": "Salary 06/2026",
+    "counterparty": "Alpenblick Logistik GmbH",
+    "amount": 5313.6
+  },
+  "anomalies": [],
+  "edge_case": "legit_special_payment",
+  "number_style": "en"
+}

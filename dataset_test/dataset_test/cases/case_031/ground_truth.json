@@ -1,0 +1,93 @@
+{
+  "case_id": "case_031",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Sarah Hofer",
+    "period": "2025-02",
+    "pay_date": "2025-02-28",
+    "base_salary": 4650.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 4650.0,
+    "social_security": 837.0,
+    "income_tax": 762.6,
+    "net_pay": 3050.4,
+    "payment_iban": "AT695479896751423977"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Sarah Hofer",
+    "iban": "AT695479896751423977",
+    "period": "2025-02",
+    "opening_balance": 3589.66,
+    "closing_balance": 4990.05,
+    "transactions": [
+      {
+        "date": "2025-02-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -915.12
+      },
+      {
+        "date": "2025-02-05",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -27.59
+      },
+      {
+        "date": "2025-02-05",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -62.73
+      },
+      {
+        "date": "2025-02-07",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -19.97
+      },
+      {
+        "date": "2025-02-18",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -84.01
+      },
+      {
+        "date": "2025-02-23",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -58.41
+      },
+      {
+        "date": "2025-02-27",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -116.87
+      },
+      {
+        "date": "2025-02-28",
+        "description": "Salary 02/2025",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 2685.09
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-02-28",
+    "description": "Salary 02/2025",
+    "counterparty": "Donautal Software GmbH",
+    "amount": 2685.09
+  },
+  "anomalies": [
+    {
+      "type": "net_amount_mismatch",
+      "description": "Salary credit differs from the payslip net pay.",
+      "details": {
+        "payslip_net": 3050.4,
+        "statement_credit": 2685.09
+      }
+    }
+  ],
+  "edge_case": null,
+  "number_style": "en"
+}

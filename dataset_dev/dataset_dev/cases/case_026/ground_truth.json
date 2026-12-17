@@ -1,0 +1,84 @@
+{
+  "case_id": "case_026",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Stefan Pichler",
+    "period": "2026-01",
+    "pay_date": "2026-01-28",
+    "base_salary": 3250.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3250.0,
+    "social_security": 585.0,
+    "income_tax": 533.0,
+    "net_pay": 2132.0,
+    "payment_iban": "AT171390053293183933"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Stefan Pichler",
+    "iban": "AT171390053293183933",
+    "period": "2026-01",
+    "opening_balance": 275.75,
+    "closing_balance": 1323.86,
+    "transactions": [
+      {
+        "date": "2026-01-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -639.6
+      },
+      {
+        "date": "2026-01-04",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -104.64
+      },
+      {
+        "date": "2026-01-05",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -46.2
+      },
+      {
+        "date": "2026-01-18",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -96.83
+      },
+      {
+        "date": "2026-01-26",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -5.33
+      },
+      {
+        "date": "2026-01-26",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -72.72
+      },
+      {
+        "date": "2026-01-28",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -118.57
+      },
+      {
+        "date": "2026-01-28",
+        "description": "Salary 01/2026",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 2132.0
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-01-28",
+    "description": "Salary 01/2026",
+    "counterparty": "Donautal Software GmbH",
+    "amount": 2132.0
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "number_style": "en"
+}

@@ -1,0 +1,102 @@
+{
+  "case_id": "case_011",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Lena Weber",
+    "period": "2025-10",
+    "pay_date": "2025-10-28",
+    "base_salary": 3500.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3500.0,
+    "social_security": 630.0,
+    "income_tax": 574.0,
+    "net_pay": 2296.0,
+    "payment_iban": "AT148951343320037917"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Lena Weber",
+    "iban": "AT148951343320037917",
+    "period": "2025-10",
+    "opening_balance": 2882.84,
+    "closing_balance": 3918.93,
+    "transactions": [
+      {
+        "date": "2025-10-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -688.8
+      },
+      {
+        "date": "2025-10-04",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -20.33
+      },
+      {
+        "date": "2025-10-07",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -85.08
+      },
+      {
+        "date": "2025-10-08",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -97.47
+      },
+      {
+        "date": "2025-10-15",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -66.08
+      },
+      {
+        "date": "2025-10-16",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -33.06
+      },
+      {
+        "date": "2025-10-18",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -110.51
+      },
+      {
+        "date": "2025-10-21",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -5.64
+      },
+      {
+        "date": "2025-10-23",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -58.42
+      },
+      {
+        "date": "2025-10-25",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -94.52
+      },
+      {
+        "date": "2025-10-28",
+        "description": "Salary 10/2025",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 2296.0
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-10-28",
+    "description": "Salary 10/2025",
+    "counterparty": "Donautal Software GmbH",
+    "amount": 2296.0
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "number_style": "eu"
+}

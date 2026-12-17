@@ -1,0 +1,103 @@
+{
+  "case_id": "case_021",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Andreas Bauer",
+    "period": "2026-11",
+    "base_salary": 4026.41,
+    "special_payment": 4026.41,
+    "gross_pay": 8052.82,
+    "net_pay": 5282.65,
+    "payment_iban": "AT894064666340701000"
+  },
+  "payslip_seconds": 10.6,
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "Andreas Bauer",
+    "iban": "AT894064666340701000",
+    "period": "2026-11",
+    "opening_balance": 5414.22,
+    "closing_balance": 8566.99,
+    "transactions": [
+      {
+        "date": "2026-11-01",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -47.36
+      },
+      {
+        "date": "2026-11-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -1320.66
+      },
+      {
+        "date": "2026-11-04",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -38.38
+      },
+      {
+        "date": "2026-11-09",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -5.01
+      },
+      {
+        "date": "2026-11-13",
+        "description": "Salary 11/2026",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 5282.65
+      },
+      {
+        "date": "2026-11-15",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -152.07
+      },
+      {
+        "date": "2026-11-16",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -150.78
+      },
+      {
+        "date": "2026-11-17",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -138.62
+      },
+      {
+        "date": "2026-11-17",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -51.1
+      },
+      {
+        "date": "2026-11-17",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -28.15
+      },
+      {
+        "date": "2026-11-18",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -110.03
+      },
+      {
+        "date": "2026-11-18",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -13.77
+      },
+      {
+        "date": "2026-11-28",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -73.95
+      }
+    ]
+  },
+  "bank_statement_seconds": 116.2
+}

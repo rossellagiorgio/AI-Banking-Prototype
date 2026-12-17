@@ -1,0 +1,92 @@
+{
+  "case_id": "case_006",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Lukas Huber",
+    "period": null,
+    "pay_date": "2025-03-28",
+    "base_salary": 2700.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 2700.0,
+    "social_security": 486.0,
+    "income_tax": 442.8,
+    "net_pay": 1771.2,
+    "payment_iban": "AT029247490099150251"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Lukas Huber",
+    "iban": "AT029247490099150251",
+    "period": "2025-03",
+    "opening_balance": 2024.54,
+    "closing_balance": 2885.13,
+    "transactions": [
+      {
+        "date": "2025-03-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -531.36
+      },
+      {
+        "date": "2025-03-08",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -72.5
+      },
+      {
+        "date": "2025-03-14",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -92.12
+      },
+      {
+        "date": "2025-03-14",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -46.62
+      },
+      {
+        "date": "2025-03-21",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -90.65
+      },
+      {
+        "date": "2025-03-22",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -19.86
+      },
+      {
+        "date": "2025-03-24",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -57.5
+      },
+      {
+        "date": "2025-03-28",
+        "description": "Salary 03/2025",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 1771.2
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-03-28",
+    "description": "Salary 03/2025",
+    "counterparty": "Donautal Software GmbH",
+    "amount": 1771.2
+  },
+  "anomalies": [
+    {
+      "type": "missing_field",
+      "description": "A mandatory payslip field is missing.",
+      "details": {
+        "field": "period"
+      }
+    }
+  ],
+  "edge_case": null,
+  "number_style": "en"
+}

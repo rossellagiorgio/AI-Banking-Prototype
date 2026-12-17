@@ -1,0 +1,176 @@
+{
+  "case_id": "case_030",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Sarah Pichler",
+    "period": "2026-07",
+    "pay_date": "2026-07-13",
+    "base_salary": 4270.98,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 4270.98,
+    "social_security": 768.78,
+    "income_tax": 700.44,
+    "net_pay": 2801.76,
+    "payment_iban": "AT677739216009989022"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Sarah Pichler",
+    "iban": "AT677739216009989022",
+    "period": "2026-07",
+    "opening_balance": 2862.8,
+    "closing_balance": 3511.34,
+    "transactions": [
+      {
+        "date": "2026-07-01",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -93.11
+      },
+      {
+        "date": "2026-07-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -700.44
+      },
+      {
+        "date": "2026-07-05",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -108.47
+      },
+      {
+        "date": "2026-07-05",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -56.83
+      },
+      {
+        "date": "2026-07-05",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -128.77
+      },
+      {
+        "date": "2026-07-05",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -18.23
+      },
+      {
+        "date": "2026-07-06",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -13.79
+      },
+      {
+        "date": "2026-07-09",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -151.49
+      },
+      {
+        "date": "2026-07-09",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -114.94
+      },
+      {
+        "date": "2026-07-11",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -57.68
+      },
+      {
+        "date": "2026-07-11",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -27.22
+      },
+      {
+        "date": "2026-07-12",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -103.42
+      },
+      {
+        "date": "2026-07-12",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -78.97
+      },
+      {
+        "date": "2026-07-13",
+        "description": "Salary 07/2026",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 2801.76
+      },
+      {
+        "date": "2026-07-20",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -52.35
+      },
+      {
+        "date": "2026-07-23",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -102.33
+      },
+      {
+        "date": "2026-07-24",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -51.28
+      },
+      {
+        "date": "2026-07-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -115.32
+      },
+      {
+        "date": "2026-07-25",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -55.09
+      },
+      {
+        "date": "2026-07-26",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -5.66
+      },
+      {
+        "date": "2026-07-27",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -14.29
+      },
+      {
+        "date": "2026-07-27",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -5.78
+      },
+      {
+        "date": "2026-07-28",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -97.76
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-07-13",
+    "description": "Salary 07/2026",
+    "counterparty": "Kaiserwald Bau AG",
+    "amount": 2801.76
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "payslip_style": "en",
+  "statement_style": "eu",
+  "statement_layout": "serif"
+}

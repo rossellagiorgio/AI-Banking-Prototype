@@ -1,0 +1,170 @@
+{
+  "case_id": "case_038",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "David Berger",
+    "period": "2026-03",
+    "pay_date": "2026-03-13",
+    "base_salary": 3589.19,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3589.19,
+    "social_security": 646.05,
+    "income_tax": 588.63,
+    "net_pay": 2354.51,
+    "payment_iban": "AT965610143888993756"
+  },
+  "bank_statement": {
+    "bank_name": "Bank Nordalp AG",
+    "account_holder": "David Berger",
+    "iban": "AT965610143888993756",
+    "period": "2026-03",
+    "opening_balance": 2352.0,
+    "closing_balance": 2480.67,
+    "transactions": [
+      {
+        "date": "2026-03-01",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -97.19
+      },
+      {
+        "date": "2026-03-02",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -19.84
+      },
+      {
+        "date": "2026-03-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -588.63
+      },
+      {
+        "date": "2026-03-03",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -130.85
+      },
+      {
+        "date": "2026-03-04",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -113.91
+      },
+      {
+        "date": "2026-03-07",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -93.79
+      },
+      {
+        "date": "2026-03-10",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -144.68
+      },
+      {
+        "date": "2026-03-11",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -123.56
+      },
+      {
+        "date": "2026-03-12",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -76.83
+      },
+      {
+        "date": "2026-03-13",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -30.59
+      },
+      {
+        "date": "2026-03-13",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -111.23
+      },
+      {
+        "date": "2026-03-13",
+        "description": "Salary 03/2026",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 2354.51
+      },
+      {
+        "date": "2026-03-14",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -37.94
+      },
+      {
+        "date": "2026-03-15",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -12.41
+      },
+      {
+        "date": "2026-03-17",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -55.99
+      },
+      {
+        "date": "2026-03-18",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -53.3
+      },
+      {
+        "date": "2026-03-19",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -79.57
+      },
+      {
+        "date": "2026-03-21",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -68.98
+      },
+      {
+        "date": "2026-03-22",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -146.14
+      },
+      {
+        "date": "2026-03-24",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -55.99
+      },
+      {
+        "date": "2026-03-24",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -81.98
+      },
+      {
+        "date": "2026-03-28",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -102.44
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-03-13",
+    "description": "Salary 03/2026",
+    "counterparty": "Alpenblick Logistik GmbH",
+    "amount": 2354.51
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "payslip_style": "en",
+  "statement_style": "en",
+  "statement_layout": "classic"
+}

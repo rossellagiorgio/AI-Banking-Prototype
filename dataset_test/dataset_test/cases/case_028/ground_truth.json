@@ -1,0 +1,102 @@
+{
+  "case_id": "case_028",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Sarah Weber",
+    "period": "2026-02",
+    "pay_date": "2026-02-28",
+    "base_salary": 4450.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 4450.0,
+    "social_security": 801.0,
+    "income_tax": 729.8,
+    "net_pay": 2919.2,
+    "payment_iban": "AT106299289754595303"
+  },
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Sarah Weber",
+    "iban": "AT106299289754595303",
+    "period": "2026-02",
+    "opening_balance": 287.51,
+    "closing_balance": 1859.73,
+    "transactions": [
+      {
+        "date": "2026-02-01",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -71.75
+      },
+      {
+        "date": "2026-02-02",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -114.31
+      },
+      {
+        "date": "2026-02-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -875.76
+      },
+      {
+        "date": "2026-02-03",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -66.02
+      },
+      {
+        "date": "2026-02-04",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -8.83
+      },
+      {
+        "date": "2026-02-07",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -71.09
+      },
+      {
+        "date": "2026-02-15",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -12.68
+      },
+      {
+        "date": "2026-02-20",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -22.43
+      },
+      {
+        "date": "2026-02-22",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -73.84
+      },
+      {
+        "date": "2026-02-25",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -30.27
+      },
+      {
+        "date": "2026-02-28",
+        "description": "Salary 02/2026",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 2919.2
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-02-28",
+    "description": "Salary 02/2026",
+    "counterparty": "Alpenblick Logistik GmbH",
+    "amount": 2919.2
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "number_style": "en"
+}

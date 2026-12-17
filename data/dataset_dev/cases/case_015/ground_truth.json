@@ -1,0 +1,131 @@
+{
+  "case_id": "case_015",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Lukas Berger",
+    "period": "2026-09",
+    "pay_date": "2026-09-13",
+    "base_salary": 4612.7,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 4612.7,
+    "social_security": 830.29,
+    "income_tax": 756.48,
+    "net_pay": 3025.93,
+    "payment_iban": "AT214562328588424745"
+  },
+  "bank_statement": {
+    "bank_name": "Wiener Kreditbank AG",
+    "account_holder": "Lena Huber",
+    "iban": "AT214562328588424745",
+    "period": "2026-09",
+    "opening_balance": 2999.04,
+    "closing_balance": 4105.0,
+    "transactions": [
+      {
+        "date": "2026-09-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -756.48
+      },
+      {
+        "date": "2026-09-08",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -11.8
+      },
+      {
+        "date": "2026-09-12",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -106.6
+      },
+      {
+        "date": "2026-09-13",
+        "description": "Salary 09/2026",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 3025.93
+      },
+      {
+        "date": "2026-09-16",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -98.03
+      },
+      {
+        "date": "2026-09-18",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -72.49
+      },
+      {
+        "date": "2026-09-18",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -143.86
+      },
+      {
+        "date": "2026-09-19",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -129.47
+      },
+      {
+        "date": "2026-09-22",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -106.21
+      },
+      {
+        "date": "2026-09-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -153.89
+      },
+      {
+        "date": "2026-09-25",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -135.32
+      },
+      {
+        "date": "2026-09-26",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -4.16
+      },
+      {
+        "date": "2026-09-27",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -142.96
+      },
+      {
+        "date": "2026-09-28",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -58.7
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2026-09-13",
+    "description": "Salary 09/2026",
+    "counterparty": "Kaiserwald Bau AG",
+    "amount": 3025.93
+  },
+  "anomalies": [
+    {
+      "type": "name_mismatch",
+      "description": "Account holder differs from the employee.",
+      "details": {
+        "payslip_employee": "Lukas Berger",
+        "statement_holder": "Lena Huber"
+      }
+    }
+  ],
+  "edge_case": null,
+  "payslip_style": "en",
+  "statement_style": "en",
+  "statement_layout": "modern"
+}

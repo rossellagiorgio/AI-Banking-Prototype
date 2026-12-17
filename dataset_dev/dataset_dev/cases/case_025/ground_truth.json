@@ -1,0 +1,87 @@
+{
+  "case_id": "case_025",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Lukas Berger",
+    "period": "2025-09",
+    "pay_date": "2025-09-28",
+    "base_salary": 3650.0,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3650.0,
+    "social_security": 657.0,
+    "income_tax": 598.6,
+    "net_pay": 2394.4,
+    "payment_iban": "AT931746120047113826"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Lukas Berger",
+    "iban": "AT931746120047113826",
+    "period": "2025-09",
+    "opening_balance": 1333.34,
+    "closing_balance": -3.82,
+    "transactions": [
+      {
+        "date": "2025-09-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -718.32
+      },
+      {
+        "date": "2025-09-07",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -56.14
+      },
+      {
+        "date": "2025-09-09",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -84.38
+      },
+      {
+        "date": "2025-09-18",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -72.54
+      },
+      {
+        "date": "2025-09-20",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -112.99
+      },
+      {
+        "date": "2025-09-21",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -100.87
+      },
+      {
+        "date": "2025-09-22",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -85.1
+      },
+      {
+        "date": "2025-09-24",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -106.82
+      }
+    ]
+  },
+  "salary_credit": null,
+  "anomalies": [
+    {
+      "type": "missing_salary_credit",
+      "description": "No salary credit on the bank statement.",
+      "details": {
+        "payslip_net": 2394.4
+      }
+    }
+  ],
+  "edge_case": null,
+  "number_style": "en"
+}

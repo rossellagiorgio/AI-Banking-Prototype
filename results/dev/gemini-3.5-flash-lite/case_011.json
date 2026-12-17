@@ -1,0 +1,115 @@
+{
+  "case_id": "case_011",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "David Wagner",
+    "period": "2025-04",
+    "base_salary": 2413.54,
+    "special_payment": 0.0,
+    "gross_pay": 2413.54,
+    "net_pay": 1583.28,
+    "payment_iban": "AT123281206797403447"
+  },
+  "payslip_seconds": 1.0,
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "David Wagner",
+    "iban": "AT123281206797403447",
+    "period": "2025-04",
+    "opening_balance": 1304.82,
+    "closing_balance": 1495.94,
+    "transactions": [
+      {
+        "date": "2025-04-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -395.82
+      },
+      {
+        "date": "2025-04-06",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -94.23
+      },
+      {
+        "date": "2025-04-09",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -93.42
+      },
+      {
+        "date": "2025-04-09",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -13.07
+      },
+      {
+        "date": "2025-04-09",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -85.7
+      },
+      {
+        "date": "2025-04-09",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -16.16
+      },
+      {
+        "date": "2025-04-10",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -64.39
+      },
+      {
+        "date": "2025-04-13",
+        "description": "Salary 04/2025",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 1583.28
+      },
+      {
+        "date": "2025-04-14",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -51.96
+      },
+      {
+        "date": "2025-04-15",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -74.65
+      },
+      {
+        "date": "2025-04-15",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -94.7
+      },
+      {
+        "date": "2025-04-18",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -102.38
+      },
+      {
+        "date": "2025-04-22",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -93.0
+      },
+      {
+        "date": "2025-04-26",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -67.9
+      },
+      {
+        "date": "2025-04-27",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -144.78
+      }
+    ]
+  },
+  "bank_statement_seconds": 2.3
+}

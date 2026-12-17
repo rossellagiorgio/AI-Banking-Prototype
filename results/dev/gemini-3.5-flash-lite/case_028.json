@@ -1,0 +1,157 @@
+{
+  "case_id": "case_028",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Lena Hofer",
+    "period": "2025-07",
+    "base_salary": 3099.37,
+    "special_payment": 0.0,
+    "gross_pay": 3099.37,
+    "net_pay": 2033.18,
+    "payment_iban": "AT298259526949588879"
+  },
+  "payslip_seconds": 1.0,
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Lena Hofer",
+    "iban": "AT298259526949588879",
+    "period": "2025-07",
+    "opening_balance": 9339.35,
+    "closing_balance": 8929.98,
+    "transactions": [
+      {
+        "date": "2025-07-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -508.3
+      },
+      {
+        "date": "2025-07-04",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -92.47
+      },
+      {
+        "date": "2025-07-06",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -99.5
+      },
+      {
+        "date": "2025-07-06",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -143.38
+      },
+      {
+        "date": "2025-07-09",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -123.35
+      },
+      {
+        "date": "2025-07-11",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -56.91
+      },
+      {
+        "date": "2025-07-13",
+        "description": "Salary 07/2025",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 1860.57
+      },
+      {
+        "date": "2025-07-14",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -33.6
+      },
+      {
+        "date": "2025-07-15",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -66.91
+      },
+      {
+        "date": "2025-07-16",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -60.41
+      },
+      {
+        "date": "2025-07-17",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -144.68
+      },
+      {
+        "date": "2025-07-18",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -156.71
+      },
+      {
+        "date": "2025-07-20",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -24.91
+      },
+      {
+        "date": "2025-07-21",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -94.52
+      },
+      {
+        "date": "2025-07-22",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -6.89
+      },
+      {
+        "date": "2025-07-23",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -31.57
+      },
+      {
+        "date": "2025-07-23",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -82.4
+      },
+      {
+        "date": "2025-07-24",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -92.45
+      },
+      {
+        "date": "2025-07-25",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -91.53
+      },
+      {
+        "date": "2025-07-25",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -107.52
+      },
+      {
+        "date": "2025-07-26",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -137.18
+      },
+      {
+        "date": "2025-07-28",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -114.75
+      }
+    ]
+  },
+  "bank_statement_seconds": 3.0
+}

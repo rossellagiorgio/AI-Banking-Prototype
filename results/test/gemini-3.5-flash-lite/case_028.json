@@ -1,0 +1,151 @@
+{
+  "case_id": "case_028",
+  "payslip": {
+    "employer_name": "Alpenblick Logistik GmbH",
+    "employee_name": "Andreas Berger",
+    "period": "2025-09",
+    "base_salary": 2253.81,
+    "special_payment": 0.0,
+    "gross_pay": 2253.81,
+    "net_pay": 1478.5,
+    "payment_iban": "AT978734304671766907"
+  },
+  "payslip_seconds": 8.2,
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Andreas Berger",
+    "iban": "AT978734304671766907",
+    "period": "2025-09",
+    "opening_balance": 7824.16,
+    "closing_balance": 7578.16,
+    "transactions": [
+      {
+        "date": "2025-09-01",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -145.52
+      },
+      {
+        "date": "2025-09-01",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -53.5
+      },
+      {
+        "date": "2025-09-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -369.62
+      },
+      {
+        "date": "2025-09-03",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -123.08
+      },
+      {
+        "date": "2025-09-03",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -111.81
+      },
+      {
+        "date": "2025-09-06",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -93.76
+      },
+      {
+        "date": "2025-09-07",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -2.59
+      },
+      {
+        "date": "2025-09-08",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -114.01
+      },
+      {
+        "date": "2025-09-09",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -52.72
+      },
+      {
+        "date": "2025-09-11",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -20.08
+      },
+      {
+        "date": "2025-09-13",
+        "description": "Salary 09/2025",
+        "counterparty": "Alpenblick Logistik GmbH",
+        "amount": 1478.5
+      },
+      {
+        "date": "2025-09-15",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -55.21
+      },
+      {
+        "date": "2025-09-16",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -6.05
+      },
+      {
+        "date": "2025-09-17",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -56.59
+      },
+      {
+        "date": "2025-09-18",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -12.81
+      },
+      {
+        "date": "2025-09-18",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -154.94
+      },
+      {
+        "date": "2025-09-21",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -145.73
+      },
+      {
+        "date": "2025-09-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -101.37
+      },
+      {
+        "date": "2025-09-25",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -29.73
+      },
+      {
+        "date": "2025-09-25",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -138.07
+      },
+      {
+        "date": "2025-09-25",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -37.31
+      }
+    ]
+  },
+  "bank_statement_seconds": 2.8
+}

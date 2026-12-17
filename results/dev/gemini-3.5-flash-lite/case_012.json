@@ -1,0 +1,127 @@
+{
+  "case_id": "case_012",
+  "payslip": {
+    "employer_name": "Steirerhof Hotels GmbH",
+    "employee_name": "Felix Berger",
+    "period": "2026-05",
+    "base_salary": 3143.55,
+    "special_payment": 0.0,
+    "gross_pay": 3143.55,
+    "net_pay": 2062.17,
+    "payment_iban": "AT717565512567468071"
+  },
+  "payslip_seconds": 0.9,
+  "bank_statement": {
+    "bank_name": "Wiener Kreditbank AG",
+    "account_holder": "Felix Berger",
+    "iban": "AT717565512567468071",
+    "period": "2026-05",
+    "opening_balance": 2797.07,
+    "closing_balance": 2948.91,
+    "transactions": [
+      {
+        "date": "2026-05-01",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -96.38
+      },
+      {
+        "date": "2026-05-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -515.54
+      },
+      {
+        "date": "2026-05-03",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -155.8
+      },
+      {
+        "date": "2026-05-04",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -136.06
+      },
+      {
+        "date": "2026-05-04",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -148.79
+      },
+      {
+        "date": "2026-05-07",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -58.08
+      },
+      {
+        "date": "2026-05-08",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -26.55
+      },
+      {
+        "date": "2026-05-13",
+        "description": "Salary 05/2026",
+        "counterparty": "Steirerhof Hotels GmbH",
+        "amount": 2062.17
+      },
+      {
+        "date": "2026-05-15",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -77.13
+      },
+      {
+        "date": "2026-05-18",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -66.05
+      },
+      {
+        "date": "2026-05-18",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -145.79
+      },
+      {
+        "date": "2026-05-18",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -87.6
+      },
+      {
+        "date": "2026-05-21",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -79.25
+      },
+      {
+        "date": "2026-05-23",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -80.88
+      },
+      {
+        "date": "2026-05-25",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -98.94
+      },
+      {
+        "date": "2026-05-25",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -33.55
+      },
+      {
+        "date": "2026-05-27",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -103.94
+      }
+    ]
+  },
+  "bank_statement_seconds": 2.4
+}

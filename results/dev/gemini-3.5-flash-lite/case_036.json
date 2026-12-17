@@ -1,0 +1,133 @@
+{
+  "case_id": "case_036",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Sarah Pichler",
+    "period": "2026-02",
+    "base_salary": 2461.89,
+    "special_payment": 0.0,
+    "gross_pay": 2461.89,
+    "net_pay": 1615.0,
+    "payment_iban": "AT114262655110475412"
+  },
+  "payslip_seconds": 1.0,
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Sarah Pichler",
+    "iban": "AT114262655110475412",
+    "period": "2026-02",
+    "opening_balance": 3589.29,
+    "closing_balance": 3723.45,
+    "transactions": [
+      {
+        "date": "2026-02-01",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -66.14
+      },
+      {
+        "date": "2026-02-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -403.75
+      },
+      {
+        "date": "2026-02-04",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -49.22
+      },
+      {
+        "date": "2026-02-05",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -48.68
+      },
+      {
+        "date": "2026-02-06",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -61.01
+      },
+      {
+        "date": "2026-02-08",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -98.88
+      },
+      {
+        "date": "2026-02-12",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -16.42
+      },
+      {
+        "date": "2026-02-13",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -132.45
+      },
+      {
+        "date": "2026-02-13",
+        "description": "Salary 02/2026",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 1615.0
+      },
+      {
+        "date": "2026-02-14",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -6.07
+      },
+      {
+        "date": "2026-02-14",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -67.27
+      },
+      {
+        "date": "2026-02-15",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -87.98
+      },
+      {
+        "date": "2026-02-16",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -11.81
+      },
+      {
+        "date": "2026-02-16",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -57.97
+      },
+      {
+        "date": "2026-02-18",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -90.65
+      },
+      {
+        "date": "2026-02-20",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -135.88
+      },
+      {
+        "date": "2026-02-20",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -32.31
+      },
+      {
+        "date": "2026-02-25",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -114.35
+      }
+    ]
+  },
+  "bank_statement_seconds": 2.7
+}

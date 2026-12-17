@@ -1,0 +1,128 @@
+{
+  "case_id": "case_017",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Felix Gruber",
+    "period": "2025-01",
+    "pay_date": "2025-01-13",
+    "base_salary": 3556.02,
+    "special_payment": 0.0,
+    "special_payment_label": null,
+    "gross_pay": 3556.02,
+    "social_security": 640.08,
+    "income_tax": 583.19,
+    "net_pay": 2332.75,
+    "payment_iban": "AT395024026811775891"
+  },
+  "bank_statement": {
+    "bank_name": "Kaiserwald Bank AG",
+    "account_holder": "Felix Gruber",
+    "iban": "AT395024026811775891",
+    "period": "2025-01",
+    "opening_balance": 6462.22,
+    "closing_balance": 7089.4,
+    "transactions": [
+      {
+        "date": "2025-01-02",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -133.33
+      },
+      {
+        "date": "2025-01-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -583.19
+      },
+      {
+        "date": "2025-01-03",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -96.29
+      },
+      {
+        "date": "2025-01-03",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -44.63
+      },
+      {
+        "date": "2025-01-11",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -156.17
+      },
+      {
+        "date": "2025-01-13",
+        "description": "Salary 01/2025",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 2332.75
+      },
+      {
+        "date": "2025-01-14",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -18.73
+      },
+      {
+        "date": "2025-01-15",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -151.42
+      },
+      {
+        "date": "2025-01-17",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -72.33
+      },
+      {
+        "date": "2025-01-20",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -114.72
+      },
+      {
+        "date": "2025-01-20",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -17.37
+      },
+      {
+        "date": "2025-01-21",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -87.0
+      },
+      {
+        "date": "2025-01-23",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -13.39
+      },
+      {
+        "date": "2025-01-23",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -134.18
+      },
+      {
+        "date": "2025-01-28",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -82.82
+      }
+    ]
+  },
+  "salary_credit": {
+    "date": "2025-01-13",
+    "description": "Salary 01/2025",
+    "counterparty": "Kaiserwald Bau AG",
+    "amount": 2332.75
+  },
+  "anomalies": [],
+  "edge_case": null,
+  "payslip_style": "eu",
+  "statement_style": "eu",
+  "statement_layout": "serif"
+}

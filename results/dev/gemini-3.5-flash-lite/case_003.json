@@ -1,0 +1,157 @@
+{
+  "case_id": "case_003",
+  "payslip": {
+    "employer_name": "Donautal Software GmbH",
+    "employee_name": "Andreas Weber",
+    "period": "2026-04",
+    "base_salary": 2412.98,
+    "special_payment": 0.0,
+    "gross_pay": 2412.98,
+    "net_pay": 1582.91,
+    "payment_iban": "AT465787133150983930"
+  },
+  "payslip_seconds": 0.8,
+  "bank_statement": {
+    "bank_name": "Wiener Kreditbank AG",
+    "account_holder": "Andreas Weber",
+    "iban": "AT465787133150983930",
+    "period": "2026-05",
+    "opening_balance": 1210.79,
+    "closing_balance": 1407.88,
+    "transactions": [
+      {
+        "date": "2026-05-02",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -12.45
+      },
+      {
+        "date": "2026-05-02",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -12.98
+      },
+      {
+        "date": "2026-05-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -395.73
+      },
+      {
+        "date": "2026-05-03",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -27.78
+      },
+      {
+        "date": "2026-05-07",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -22.51
+      },
+      {
+        "date": "2026-05-07",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -17.02
+      },
+      {
+        "date": "2026-05-07",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -71.54
+      },
+      {
+        "date": "2026-05-08",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -105.69
+      },
+      {
+        "date": "2026-05-08",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -70.69
+      },
+      {
+        "date": "2026-05-13",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -54.59
+      },
+      {
+        "date": "2026-05-13",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -27.52
+      },
+      {
+        "date": "2026-05-13",
+        "description": "Salary 05/2026",
+        "counterparty": "Donautal Software GmbH",
+        "amount": 1582.91
+      },
+      {
+        "date": "2026-05-14",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -67.65
+      },
+      {
+        "date": "2026-05-14",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -45.17
+      },
+      {
+        "date": "2026-05-15",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -10.4
+      },
+      {
+        "date": "2026-05-16",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -35.13
+      },
+      {
+        "date": "2026-05-19",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -75.26
+      },
+      {
+        "date": "2026-05-21",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -17.25
+      },
+      {
+        "date": "2026-05-21",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -131.58
+      },
+      {
+        "date": "2026-05-26",
+        "description": "Card payment",
+        "counterparty": "Stadtapotheke",
+        "amount": -127.16
+      },
+      {
+        "date": "2026-05-28",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -40.54
+      },
+      {
+        "date": "2026-05-28",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -17.18
+      }
+    ]
+  },
+  "bank_statement_seconds": 59.0
+}

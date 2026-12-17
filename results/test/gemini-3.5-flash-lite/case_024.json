@@ -1,0 +1,145 @@
+{
+  "case_id": "case_024",
+  "payslip": {
+    "employer_name": "Kaiserwald Bau AG",
+    "employee_name": "Anna Gruber",
+    "period": "2025-02",
+    "base_salary": 2362.59,
+    "special_payment": 0.0,
+    "gross_pay": 2362.59,
+    "net_pay": 1549.86,
+    "payment_iban": "AT052474316588407663"
+  },
+  "payslip_seconds": 0.9,
+  "bank_statement": {
+    "bank_name": "Donau Kreditbank AG",
+    "account_holder": "Anna Gruber",
+    "iban": "AT550406794340092861",
+    "period": "2025-02",
+    "opening_balance": 2632.39,
+    "closing_balance": 2151.41,
+    "transactions": [
+      {
+        "date": "2025-02-03",
+        "description": "Rent",
+        "counterparty": "Hausverwaltung Lindner GmbH",
+        "amount": -387.46
+      },
+      {
+        "date": "2025-02-04",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -80.23
+      },
+      {
+        "date": "2025-02-04",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -6.29
+      },
+      {
+        "date": "2025-02-06",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -116.5
+      },
+      {
+        "date": "2025-02-10",
+        "description": "Card payment",
+        "counterparty": "Alpenmarkt",
+        "amount": -112.9
+      },
+      {
+        "date": "2025-02-11",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -152.01
+      },
+      {
+        "date": "2025-02-12",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -78.84
+      },
+      {
+        "date": "2025-02-13",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -141.76
+      },
+      {
+        "date": "2025-02-13",
+        "description": "Card payment",
+        "counterparty": "Drogerie Sonne",
+        "amount": -150.46
+      },
+      {
+        "date": "2025-02-13",
+        "description": "Salary 02/2025",
+        "counterparty": "Kaiserwald Bau AG",
+        "amount": 1549.86
+      },
+      {
+        "date": "2025-02-14",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -104.16
+      },
+      {
+        "date": "2025-02-14",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -74.44
+      },
+      {
+        "date": "2025-02-15",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -72.79
+      },
+      {
+        "date": "2025-02-17",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -16.74
+      },
+      {
+        "date": "2025-02-19",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -37.12
+      },
+      {
+        "date": "2025-02-20",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -57.71
+      },
+      {
+        "date": "2025-02-22",
+        "description": "Card payment",
+        "counterparty": "Donau Supermarkt",
+        "amount": -88.7
+      },
+      {
+        "date": "2025-02-22",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -156.01
+      },
+      {
+        "date": "2025-02-24",
+        "description": "Card payment",
+        "counterparty": "Tankstelle Westbahn",
+        "amount": -146.52
+      },
+      {
+        "date": "2025-02-28",
+        "description": "Card payment",
+        "counterparty": "Bergbaeckerei",
+        "amount": -50.2
+      }
+    ]
+  },
+  "bank_statement_seconds": 66.1
+}

@@ -1,0 +1,142 @@
+{
+  "bank_name": "Continental Trust N.V.",
+  "account_holder": "Sanne Hendriks",
+  "iban": "NL78HGGU6821675020",
+  "period": "2025-05",
+  "opening_balance": 15320.0,
+  "closing_balance": 14674.96,
+  "transactions": [
+    {
+      "date": "2025-05-01",
+      "description": "BINNENKOMENDE OVERBOEKING NL17THOM6025479805",
+      "counterparty": "THOMAS DE GROOT",
+      "amount": 114.83
+    },
+    {
+      "date": "2025-05-02",
+      "description": "SALARISBETALING NL55PIET1083224727",
+      "counterparty": "PIETER BOS",
+      "amount": 67.97
+    },
+    {
+      "date": "2025-05-07",
+      "description": "BENCHMARKSEPA DEBIT NL73JXXX3432486615",
+      "counterparty": "Jumbo",
+      "amount": -218.55
+    },
+    {
+      "date": "2025-05-07",
+      "description": "TIKKIE BETAALD NL99ZNLX1792129364",
+      "counterparty": "Zalando NL",
+      "amount": -14.57
+    },
+    {
+      "date": "2025-05-08",
+      "description": "ATM NL97QXXX5764147254 SYNTHETIC",
+      "counterparty": "Q8",
+      "amount": -337.56
+    },
+    {
+      "date": "2025-05-09",
+      "description": "SALARISBETALING NL92JANJ6922520543",
+      "counterparty": "JAN JANSEN",
+      "amount": 5624.95
+    },
+    {
+      "date": "2025-05-10",
+      "description": "VERZEKERING PREMIE SEPA INCASSO NL62VERZ3742218950",
+      "counterparty": null,
+      "amount": -858.91
+    },
+    {
+      "date": "2025-05-11",
+      "description": "SALARISBETALING NL14DAAN2128810541",
+      "counterparty": "DAAN DE VRIES",
+      "amount": 138.59
+    },
+    {
+      "date": "2025-05-12",
+      "description": "SEPA INCASSO NL77EXXX8256872349",
+      "counterparty": "Etos",
+      "amount": -6.9
+    },
+    {
+      "date": "2025-05-15",
+      "description": "TIKKIE BETAALD NL79BXXX7077561172",
+      "counterparty": "Bol.com",
+      "amount": -1450.77
+    },
+    {
+      "date": "2025-05-15",
+      "description": "IDEAL BETALING NL75TXXX9795078158",
+      "counterparty": "Thuisbezorgd",
+      "amount": -578.3
+    },
+    {
+      "date": "2025-05-15",
+      "description": "BETAALVERZOEK NL84MDNX6839533434",
+      "counterparty": "McDonald's Nederland",
+      "amount": -392.08
+    },
+    {
+      "date": "2025-05-21",
+      "description": "TIKKIE BETAALD NL87JXXX7965341615",
+      "counterparty": "Jumbo",
+      "amount": -482.22
+    },
+    {
+      "date": "2025-05-22",
+      "description": "SEPA DEBIT NL54VNXX1840427254",
+      "counterparty": "Vattenfall Nederland",
+      "amount": -19.4
+    },
+    {
+      "date": "2025-05-22",
+      "description": "BIJSCHRIJVING NL46SANN9170154372",
+      "counterparty": "SANNE BOS",
+      "amount": 37.04
+    },
+    {
+      "date": "2025-05-24",
+      "description": "DOORLOPENDE MACHTIGING NL21EXXX7342322726",
+      "counterparty": "Eneco",
+      "amount": -890.43
+    },
+    {
+      "date": "2025-05-27",
+      "description": "ATM NL39JXXX5818282551",
+      "counterparty": "Jumbo",
+      "amount": -338.26
+    },
+    {
+      "date": "2025-05-27",
+      "description": "ACCEPTGIRO NL44MDNX4935101248",
+      "counterparty": "McDonald's Nederland",
+      "amount": -183.45
+    },
+    {
+      "date": "2025-05-28",
+      "description": "PERIODIEKE OVERBOEKING NL28AHXX1239698894",
+      "counterparty": "Albert Heijn",
+      "amount": -156.96
+    },
+    {
+      "date": "2025-05-28",
+      "description": "GELDAUTOMAAT NL68AHXX7186082419",
+      "counterparty": "Albert Heijn",
+      "amount": -592.96
+    },
+    {
+      "date": "2025-05-29",
+      "description": "IDEAL NL98ZNLX6064401271",
+      "counterparty": "Zalando NL",
+      "amount": -15.29
+    },
+    {
+      "date": "2025-05-31",
+      "description": "OVERSCHRIJVING NL94ZXXX4358057468",
+      "counterparty": "Ziggo",
+      "amount": -91.81
+    }
+  ]
+}
