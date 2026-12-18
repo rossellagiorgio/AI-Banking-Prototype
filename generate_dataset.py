@@ -32,6 +32,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, Tabl
 # SETTINGS: read from the terminal 
 # ============================================================
 
+# to change the setting from the terminal without opening this code
 # every add_argument declare a parameter
 parser = argparse.ArgumentParser(description="Generate synthetic payslips and bank statements.") # to read parameters
 parser.add_argument("--n", type=int, default=40, help="number of payslip + statement pairs") 
@@ -39,6 +40,7 @@ parser.add_argument("--seed", type=int, default=42, help="same seed = same datas
 parser.add_argument("--out", default="data/dataset_dev", help="output folder")
 parser.add_argument("--anomaly-rate", type=float, default=0.35, help="share of cases with an anomaly")
 args = parser.parse_args() # arguments
+# For example, "--n" is the name of the option to write in the terminal. "--" indicates that is facultative
 
 NUMBER_OF_CASES = args.n
 SEED = args.seed
@@ -93,7 +95,7 @@ def make_name():
 
 
 def make_iban():
-    """Return a random Austrian-looking IBAN (the check digits are not real)."""
+    # return a random austrian-looking IBAN 
     digits = ""
     for _ in range(18):
         digits = digits + str(random.randint(0, 9))
@@ -101,7 +103,7 @@ def make_iban():
 
 
 def format_amount(amount, style):
-    # amount witten in one of two styles: either  en (1,850.00 EUR) or eu (1.850,00 €)
+    # amount written in one of two styles: either  en (1,850.00 EUR) or eu (1.850,00 €)
     text = f"{amount:,.2f}"                    
     if style == "en":
         return text + " EUR"
@@ -152,7 +154,7 @@ def create_case(anomaly, special_month):
     employee = make_name()
     employer = random.choice(EMPLOYERS)
     iban = make_iban()
-    base_salary = round(random.uniform(2200, 5200), 2)
+    base_salary = round(random.uniform(2200, 5200), 2) # we keep 2 numbers after the comma
     special, special_label, gross, ss, tax, net = calculate_pay(base_salary, month)
     pay_day = date(year, month, 13)
 
@@ -224,12 +226,12 @@ def create_case(anomaly, special_month):
     transactions = []
     transactions.append({"date": date(statement_year, statement_month, 3).isoformat(),
                          "description": "Rent", "counterparty": "Hausverwaltung Lindner GmbH",
-                         "amount": -round(net * 0.25, 2)})
+                         "amount": -round(net * 0.25, 2)}) # rent
     for _ in range(random.randint(10, 22)):
         day = random.randint(1, 28)
         transactions.append({"date": date(statement_year, statement_month, day).isoformat(),
                              "description": "Card payment",
-                             "counterparty": random.choice(SHOPS),
+                             "counterparty": random.choice(SHOPS), # random shops payments
                              "amount": -round(random.uniform(2, 157), 2)})
 
     if anomaly == "missing_salary_credit":
@@ -237,13 +239,13 @@ def create_case(anomaly, special_month):
     else:
         transactions.append({"date": date(statement_year, statement_month, 13).isoformat(),
                              "description": f"Salary {statement_month:02d}/{statement_year}",
-                             "counterparty": credit_payer,
+                             "counterparty": credit_payer, # salary 
                              "amount": credit_amount})
 
     transactions.sort(key=lambda t: t["date"])    # transactions ordered by date
 
     # Balances
-    opening_balance = round(1200 + random.expovariate(1 / 5000), 2) # smaller initial balances are generated
+    opening_balance = round(1200 + random.expovariate(1 / 5000), 2) # smaller initial balances are ofter generated
     total = sum(t["amount"] for t in transactions) # sum of transactions
     closing_balance = round(opening_balance + total, 2)
     if anomaly == "balance_inconsistency": # an anomaly can be introduced
@@ -282,7 +284,7 @@ LAYOUTS = {
 }
 
 def text(content, layout, size=10, bold=False):
-    """A paragraph of text written with the font of the chosen layout."""
+    # it writes a paragraph with the font of the chosen layout
     font = layout["bold"] if bold else layout["font"]
     style = ParagraphStyle("custom", fontName=font, fontSize=size, leading=size + 4)
     return Paragraph(content, style)
@@ -303,12 +305,12 @@ def make_table(rows, column_widths, header_color, font="Helvetica", bold_font="H
 
 
 def write_payslip_pdf(payslip, path, style):
-    """Build the payslip as a list of blocks (title, text, tables) and save it."""
+    # Build the payslip as a list of blocks (title, text, tables)
     blocks = []
     blocks.append(Paragraph(payslip["employer_name"] or "", STYLES["Title"]))
     blocks.append(Paragraph("<b>PAYSLIP</b>", STYLES["Heading2"]))
 
-    # Header: employee data, one "label: value" per line
+    # Header: employee data
     blocks.append(Paragraph("Employee: " + (payslip["employee_name"] or ""), STYLES["Normal"]))
     blocks.append(Paragraph("Pay period: " + (payslip["period"] or ""), STYLES["Normal"]))
     pay_date = format_date(date.fromisoformat(payslip["pay_date"]), style)
@@ -338,7 +340,7 @@ def write_payslip_pdf(payslip, path, style):
 
 
 def write_statement_pdf(statement, path, style, layout_name):
-    """Build the bank statement with the chosen visual layout."""
+    # build the bank statement with the chosen visual layout
     layout = LAYOUTS[layout_name]
     blocks = []
     blocks.append(text(statement["bank_name"], layout, size=18, bold=True))
@@ -414,7 +416,7 @@ for i in range(1, NUMBER_OF_CASES + 1):
 
     # Create the folder and the files of this case
     folder = os.path.join(OUTPUT_FOLDER, "cases", case_id)
-    os.makedirs(folder, exist_ok=True)
+    os.makedirs(folder, exist_ok=True) # here styles are chosen
     payslip_style = random.choice(["en", "eu"])
     statement_style = random.choice(["en", "eu"])
     write_payslip_pdf(payslip, os.path.join(folder, "payslip.pdf"), payslip_style)
@@ -444,8 +446,8 @@ for i in range(1, NUMBER_OF_CASES + 1):
                                           "description": ANOMALY_TYPES[anomaly],
                                           "details": details})
 
-    with open(os.path.join(folder, "ground_truth.json"), "w", encoding="utf-8") as f:
-        json.dump(ground_truth, f, indent=2, ensure_ascii=False)
+    with open(os.path.join(folder, "ground_truth.json"), "w", encoding="utf-8") as f: # build the path of the file
+        json.dump(ground_truth, f, indent=2, ensure_ascii=False) # to transform the text in json
 
     labels.append({"case_id": case_id,
                    "has_anomaly": anomaly is not None,
@@ -455,7 +457,7 @@ for i in range(1, NUMBER_OF_CASES + 1):
                    "statement_style": statement_style, 
                    "statement_layout": layout_name})
 
-# Save the labels file (one row per case)
+# Save the labels file to have a sum up of all the dataset as a unique table
 with open(os.path.join(OUTPUT_FOLDER, "labels.csv"), "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(f, fieldnames=["case_id", "has_anomaly", "anomaly_type",
                                            "edge_case", "payslip_style", "statement_style", "statement_layout"])
